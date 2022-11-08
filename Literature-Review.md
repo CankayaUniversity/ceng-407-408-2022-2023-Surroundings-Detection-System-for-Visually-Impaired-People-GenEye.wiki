@@ -16,10 +16,18 @@
 <li>
  It recognizes objects in its view such as vehicles, obstacles, traffic signals, zebra crossings, furniture
 </li>
+<li>
  Identifies people, approximate age, expressions and recognizes people if a name is attached
+</li>
+<li> 
  Can read books, road signs and newspapers and manuscripts
- Can talk in Indian regional languages such as Hindi, Tamil and Telugu
- Give directions to a destination when asked, using GPS
+</li>
+<li> 
+Can talk in Indian regional languages such as Hindi, Tamil and Telugu
+</li>
+<li> 
+Give directions to a destination when asked, using GPS
+</li>
 </ul>
 <h3>Dulight by Baidu</h3>
 <h1>4. Potential Problems</h1>
