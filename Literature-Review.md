@@ -9,12 +9,12 @@
 <h1>1. Introduction</h1>
 <h1>2. Computer Vision</h1>
 
-<h2>Features</h2>
+<h2>2.2 Features</h2>
 
 <ol>
-  <li><h2>Money Recogniton</h2>
+  <li><h2>2.2.1 Money Recogniton</h2>
     <ul>
-      <li><h2>SURF</h2>
+      <li><h2>2.2.1.1 SURF</h2>
        <p>The SURF method (Speeded Up Robust Features) is a fast and robust algorithm for local, similarity invariant representation and comparison of images. The main interest of the SURF approach lies in its fast computation of operators using box filters, thus enabling real-time applications such as tracking and object recognition.</p>
       </li>
     </ul>
