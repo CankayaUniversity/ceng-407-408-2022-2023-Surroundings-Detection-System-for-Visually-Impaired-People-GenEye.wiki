@@ -7,7 +7,7 @@
 - Conclusion
 <h2>Abstract</h2>
 <h1>1. Introduction</h1>
-<h1>Computer Vision</h1>
+<h1>2. Computer Vision</h1>
 <h2>Methods</h2>
 <h1>3. Similar Applications</h1>
 <h3>Smart Vision Glasses by SHG Technologies</h3>
