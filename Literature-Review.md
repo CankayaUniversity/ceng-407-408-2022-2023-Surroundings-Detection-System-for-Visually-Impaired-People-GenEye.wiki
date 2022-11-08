@@ -9,11 +9,11 @@
 <h1>1. Introduction</h1>
 <h1>2. Computer Vision</h1>
 <h2>Features</h2>
-<ul>
+<ol>
 <li><h3>Money Recogniton</h3></li>
 <li><h3>Surrounding Detection</h3></li>
 <li><h3>Public Transport Detection</h3></li>
-</ul>
+</ol>
 <h1>3. Similar Applications</h1>
 <h3>Smart Vision Glasses by SHG Technologies</h3>
 <p>SMART VISION GLASSES is a wearable device for the blind/visually impaired using Artificial Intelligence, Machine Vision, and Machine Learning. The device has an electronic brain (artificial intelligence) which transforms their dark world into a more interactive, interesting and independent world. They can read their favourite book, catch up with the news on magazines and newspapers, students can write their exams without scribes and so much more.
