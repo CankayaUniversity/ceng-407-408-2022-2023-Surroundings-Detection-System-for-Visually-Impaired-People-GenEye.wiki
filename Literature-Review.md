@@ -14,7 +14,9 @@
 <ol>
   <li><h3>Money Recogniton</h3>
     <ul>
-      <li>EXAMPLE METHOD</li>
+      <li>EXAMPLE METHOD
+       <p>EXAMPLE EXP</p>
+      </li>
     </ul>
   </li>
   <li><h3>Surrounding Detection</h3></li>
