@@ -30,6 +30,7 @@ Can talk in Indian regional languages such as Hindi, Tamil and Telugu
 Give directions to a destination when asked, using GPS
 </li>
 </ul>
+REFERANS
 <h3>Dulight by Baidu</h3>
 <p>Dulight is a mobile application for the blind/visually impaired using Artificial Intelligence, computer vision. Dulight makes it possible for visually impared people to identify their surroundings and people around them.</p>
 <ul>
@@ -38,7 +39,7 @@ Give directions to a destination when asked, using GPS
 <li>Can recoginze how much money does the user hold in their hands.</li>
 <li>Can recoginze faces of people around the user</li>
 </ul>
-
+REFERANS
 <h1>4. Potential Problems</h1>
 <h1>5. Conclusion</h1>
 
