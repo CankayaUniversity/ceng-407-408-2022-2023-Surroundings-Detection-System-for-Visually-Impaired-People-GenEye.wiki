@@ -10,10 +10,11 @@
 <h1>2. Computer Vision</h1>
 <h2>Features</h2>
 <ol>
-<li><h3>Money Recogniton</h3></li>
+<li><h3>Money Recogniton</h3>
 <ul>
 <li>EXAMPLE METHOD</li>
 </ul>
+</li>
 <li><h3>Surrounding Detection</h3></li>
 <li><h3>Public Transport Detection</h3></li>
 </ol>
