@@ -11,7 +11,7 @@
 
 <h2>2.2 Features</h2>
 
-<ol>
+<ul>
   <li><h2>2.2.1 Money Recogniton</h2>
     <ul>
       <li><h2>2.2.1.1 SURF</h2>
@@ -21,7 +21,7 @@
   </li>
   <li><h3>Surrounding Detection</h3></li>
   <li><h3>Public Transport Detection</h3></li>
-</ol>
+</ul>
 
 
 <h1>3. Similar Applications</h1>
