@@ -19,7 +19,13 @@
       </li>
     </ul>
   </li>
-  <li><h2>2.2.2 Surrounding Detection</h2></li>
+  <li><h2>2.2.2 Surrounding Detection</h2>
+    <ul>
+     <li><h2>2.2.2.1 CNN and RNN</h2>
+      <p>RNN and CNN are one of the two basic architectures of deep learning. RNN is used for problems expressed as time series. For example, audio processing, speech-to-text, text-to-speech, chatbot, machine translation, and text summarization. In the RNN structure, the information coming to the neural networks is associated with certain weight constants in the layers, resulting in an estimate. If we recall the CNN architecture, the neural network receives data of a certain size. Therefore, CNN is a deep learning algorithm that is generally used in image processing and takes images as input. This algorithm, which captures and classifies features (features) in images with different processes, consists of different layers.</p>
+     </li>
+    </ul>
+  </li>
   <li><h2>2.2.3 Public Transport Detection</h2></li>
 </ul>
 
