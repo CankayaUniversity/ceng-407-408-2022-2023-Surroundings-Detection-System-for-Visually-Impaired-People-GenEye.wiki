@@ -19,8 +19,8 @@
       </li>
     </ul>
   </li>
-  <li><h3>2.2.2 Surrounding Detection</h3></li>
-  <li><h3>2.2.3 Public Transport Detection</h3></li>
+  <li><h2>2.2.2 Surrounding Detection</h2></li>
+  <li><h2>2.2.3 Public Transport Detection</h2></li>
 </ul>
 
 
