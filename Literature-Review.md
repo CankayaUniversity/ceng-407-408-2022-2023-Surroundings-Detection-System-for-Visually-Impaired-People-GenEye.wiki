@@ -18,6 +18,7 @@
        <p>The SURF method (Speeded Up Robust Features) is a fast and robust algorithm for local, similarity invariant representation and comparison of images. The main interest of the SURF approach lies in its fast computation of operators using box filters, thus enabling real-time applications such as tracking and object recognition.</p>
       </li>
     </ul>
+<br/><br/>
   </li>
   <li><h2>2.2.2 Surrounding Detection</h2>
     <ul>
