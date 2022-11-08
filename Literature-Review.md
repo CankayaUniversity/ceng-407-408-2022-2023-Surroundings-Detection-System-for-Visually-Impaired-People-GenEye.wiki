@@ -6,11 +6,18 @@
 - Potential Problems
 - Conclusion
 <h2>Abstract</h2>
-<p>To be able to see is a very important trait </p>
 <h1>1. Introduction</h1>
 <h1>2. Methods</h1>
-<h3>CNN</h3>
 <h1>3. Similar Applications</h1>
+<h3>Smart Vision Glasses by SHG Technologies</h3>
+<p>SMART VISION GLASSES is a wearable device for the blind/visually impaired using Artificial Intelligence, Machine Vision, and Machine Learning. The device has an electronic brain (artificial intelligence) which transforms their dark world into a more interactive, interesting and independent world. They can read their favourite book, catch up with the news on magazines and newspapers, students can write their exams without scribes and so much more.
+* It recognizes objects in its view such as vehicles, obstacles, traffic signals, zebra crossings, furniture
+* Identifies people, approximate age, expressions and recognizes people if a name is attached
+* Can read books, road signs and newspapers and manuscripts
+* Can talk in Indian regional languages such as Hindi, Tamil and Telugu
+* Give directions to a destination when asked, using GPS
+</p>
+<h3>Dulight by Baidu</h3>
 <h1>4. Potential Problems</h1>
 <h1>5. Conclusion</h1>
 
