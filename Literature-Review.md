@@ -62,13 +62,15 @@ detection</p>
 </ul>
 <h1>4. GenEye Features</h1>
 <ul>
-<p>There will be several features in our project mainly considering real time processing. GenEye will process the data that it gathered by observing that specific environment in real time. And this property will be applied by  using the YOLO algorithm. </p>
+<p>There will be several features in our project mainly considering real time processing. GenEye will process the data that it gathered by observing that specific environment in real time. And this property will be applied mainly using YOLO algorithm. </p>
 <li><h2>4.1 Surrounding Detection</h2></li>
-<p>In our surrounding detection system, when the user activates this mode, it will recognize the environment and inform the user about the dangers and specific things that the user has to pay attention. </p>
+<p>In our surrounding detection system, when the user activates this mode, it will recognize the environment and inform the user about the dangers and specific things that the user has to pay attention to. This mode will mainly consider easing the way that users walk through in their daily lives. </p>
+<p>
 <li><h2>4.2 Money Recognition and Calculation</h2></li>
-<p>In money recognition and calculation mode, the mode will first detect the banknote itself, and how much amount it represents. And it will inform the user about the amount of money he/she holds in his/her hand. </p>
+<p>In money recognition and calculation mode, the mode will first detect the banknote itself, and how much amount it represents. And it will inform the user about the amount of money they hold in their hand. This mode mainly aims to provide a more comfortable shopping experience to users.</p>
+<p> OCR method can be a good help in the development of this mode since its pretty good at recognising text documents. </p>
 <li><h2>4.3 Public Transport Recognition</h2></li>
-<p>In public transport recognition mode, the mode will detect the id of the bus by recognizing the number that is written on it. So that user will be able to decide whether they should take that bus or not. </p>
+<p>In public transport recognition mode, it will detect the id of the bus by recognizing the number that is written on it. So it will help users to find the right bus that they wanted to take. This mode aims to help users by preventing mistaken road trips that they may experience throughout different routes. </p>
 </ul>
     
 
