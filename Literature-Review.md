@@ -38,6 +38,8 @@ number of colors, which are usually contrasted to the
 surroundings. Image areas containing these colors are 
 extracted from the input image and then used as a base for 
 detection</p>
+<li><h2>3.1.2 Character Based Methods</h2></li>
+<p>Two of our modes which are: Money Recognition and Public Transport Recognition will be recognise numbers and characters. For this purpose STR can be used.In computer vision, machines can read text in natural scenes by first detecting text regions, cropping those regions, and subsequently recognizing text in those regions. The vision task of recognizing text from the cropped regions is called Scene Text Recognition (STR). [[<a href = "#9">9</a>]]</p>
 </ul>
 <h1>GenEye Features</h1>
 <ul>
