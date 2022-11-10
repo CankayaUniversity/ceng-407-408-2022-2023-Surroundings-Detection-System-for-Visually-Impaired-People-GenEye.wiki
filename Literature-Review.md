@@ -62,13 +62,13 @@ detection</p>
 </ul>
 <h1>4. GenEye Features</h1>
 <ul>
-<p>There will be several features 
+<p>There will be several features in our project mainly considering real time processing. GenEye will process the data that it gathered by observing that specific environment in real time. And this property will be applied by  using the YOLO algorithm. </p>
 <li><h2>4.1 Surrounding Detection</h2></li>
-<p>In our surrounding detection system, during the time user activates this mode, it will recognize the environment and inform the user about the dangers and specific things that the user has to pay attention.</p>
+<p>In our surrounding detection system, when the user activates this mode, it will recognize the environment and inform the user about the dangers and specific things that the user has to pay attention. </p>
 <li><h2>4.2 Money Recognition and Calculation</h2></li>
-<p>In money recognition and calculation mode, the mode will first detect the banknote itself, basically how much amount it represents. And it informs the user about the amount of money he/she holds in their hand. </p>
+<p>In money recognition and calculation mode, the mode will first detect the banknote itself, and how much amount it represents. And it will inform the user about the amount of money he/she holds in his/her hand. </p>
 <li><h2>4.3 Public Transport Recognition</h2></li>
-<p>In public transport recognition mode, the mode will detect the id of the bus by recognizing the number that is written on it. So that user will be able to decide on whether they should take that bus or not. </p>
+<p>In public transport recognition mode, the mode will detect the id of the bus by recognizing the number that is written on it. So that user will be able to decide whether they should take that bus or not. </p>
 </ul>
     
 
