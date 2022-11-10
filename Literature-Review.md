@@ -44,17 +44,17 @@ detection</p>
 <p>Two of our modes which are: Money Recognition and Public Transport Recognition will be recognise numbers and characters. For Public Transport ID Recognition purpose, STR can be used.In computer vision, machines can read text in natural scenes by first detecting text regions, cropping those regions, and subsequently recognizing text in those regions. The vision task of recognizing text from the cropped regions is called Scene Text Recognition (STR). [<a href = "#9">9</a>]</p><br/>
 <p>For the Money Recognition and Counting mode, OCR and Edge-based Methods can be used as well. OCR stands for Optical Character Recognition and refers to a software technology that electronically identifies text (written or printed) inside an image file or physical document, such as a scanned document, and converts it into a machine-readable text form to be used for data processing. It is also known as text recognition.[<a href = "#9">9</a>]</p>
 </ul>
-<h1>GenEye Features</h1>
+<h1>4. GenEye Features</h1>
 <ul>
-<li><h2>2.2.1 Surrounding Detection</h2></li>
-<li><h2>2.2.2 Money Recognition and Calculation</h2></li>
-<li><h2>2.2.3 Public Transport Recognition</h2></li>
+<li><h2>4.1 Surrounding Detection</h2></li>
+<li><h2>4.2 Money Recognition and Calculation</h2></li>
+<li><h2>4.3 Public Transport Recognition</h2></li>
 </ul>
     
 
 
-<h1>3. Similar Applications</h1>
-<h3>Smart Vision Glasses by SHG Technologies</h3>
+<h1>5. Similar Applications</h1>
+<h3>5.1 Smart Vision Glasses by SHG Technologies</h3>
 <p>SMART VISION GLASSES is a wearable device for the blind/visually impaired using Artificial Intelligence, Machine Vision, and Machine Learning. The device has an electronic brain (artificial intelligence) which transforms their dark world into a more interactive, interesting and independent world. They can read their favourite book, catch up with the news on magazines and newspapers, students can write their exams without scribes and so much more.[<a href="#7">7</a>]
 </p>
 <ul>
@@ -76,7 +76,7 @@ Give directions to a destination when asked, using GPS
 [[https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/media2.jpg|alt=alg-comp]]
 </ul>
 
-<h3>Dulight by Baidu</h3>
+<h3>5.2 Dulight by Baidu</h3>
 <p>Dulight is a mobile application for the blind/visually impaired using Artificial Intelligence, computer vision. Dulight makes it possible for visually impared people to identify their surroundings and people around them.[<a href = "#8">8</a>]</p>
 <ul>
 <li>It recoginzes the objects and obstacles around the user</li>
@@ -85,10 +85,10 @@ Give directions to a destination when asked, using GPS
 <li>Can recoginze faces of people around the user</li>
 </ul>
 
-<h1>4. Potential Problems</h1>
+<h1>6. Potential Problems</h1>
 <p>Our project aims to use Machine Learning, Deep Learning and Computer Vision, a mobile platform may can't handle all the computation. Due to this fact, there may be some delay problems, which can be a big problem for the user.</p><br/>
 <p>To overcome this problem we may build a server for the calculation and prediction purposes.</p><br/>
-<h1>5. Conclusion</h1>
+<h1>7. Conclusion</h1>
 <h2>References</h2>
 <p> [<a id="1">1</a>] Hendry, Rung-Ching Chen, Automatic License Plate Recognition via sliding-window darknet-YOLO deep learning, Image and Vision Computing, Volume 87, 2019, Pages 47-56, ISSN 0262-8856, https://doi.org/10.1016/j.imavis.2019.04.007.</p>
 <p>[<a id="2">2</a>] G. A. R. Sanchez, “A Computer Vision-Based Banknote Recognition System for the Blind with an Accuracy of 98% on Smartphone Videos,” Journal of the Korea Society of Computer and Information, vol. 24, no. 6, pp. 67–72, Jun. 2019.</p>
