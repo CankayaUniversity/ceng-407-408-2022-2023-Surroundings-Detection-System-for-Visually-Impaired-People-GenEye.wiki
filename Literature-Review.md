@@ -1,13 +1,16 @@
 ## Contents
-- <a href = "#ref">Abstract</a>
-- Introduction
-- Computer Vision
-- Similar Applications 
-- Potential Problems
-- Conclusion
+- <a href = "#abst">Abstract</a>
+- <a href = "#intro">Introduction</a>
+- <a href = "#cmpvis">Computer Vision</a>
+- <a href = "#simapp">Similar Applications</a>
+- <a href = "#prob">Potential Problems</a>
+- <a href = "#concl">Conclusion</a>
+
+
+
 [<a id = "abst"></a>]<h2>Abstract</h2>
-<h1>1. Introduction</h1>
-<h1>2. Computer Vision</h1>
+[<a id = "intro"></a>]<h1>1. Introduction</h1>
+[<a id = "cmpvis"></a>]<h1>2. Computer Vision</h1>
 
 <h2>2.1 Techniques</h2>
 <ul>
@@ -34,7 +37,7 @@
     
 
 
-<h1>3. Similar Applications</h1>
+[<a id = "simapp"></a>]<h1>3. Similar Applications</h1>
 <h3>Smart Vision Glasses by SHG Technologies</h3>
 <p>SMART VISION GLASSES is a wearable device for the blind/visually impaired using Artificial Intelligence, Machine Vision, and Machine Learning. The device has an electronic brain (artificial intelligence) which transforms their dark world into a more interactive, interesting and independent world. They can read their favourite book, catch up with the news on magazines and newspapers, students can write their exams without scribes and so much more.[<a href="#7">7</a>]
 </p>
@@ -66,8 +69,8 @@ Give directions to a destination when asked, using GPS
 <li>Can recoginze faces of people around the user</li>
 </ul>
 
-<h1>4. Potential Problems</h1>
-<h1>5. Conclusion</h1>
+[<a id = "prob"></a>]<h1>4. Potential Problems</h1>
+[<a id = "concl"></a>]<h1>5. Conclusion</h1>
 
 [<a id= "ref"></a>]<h2>References</h2>
 <p> [<a id="1">1</a>] Hendry, Rung-Ching Chen, Automatic License Plate Recognition via sliding-window darknet-YOLO deep learning, Image and Vision Computing, Volume 87, 2019, Pages 47-56, ISSN 0262-8856, https://doi.org/10.1016/j.imavis.2019.04.007.</p>
