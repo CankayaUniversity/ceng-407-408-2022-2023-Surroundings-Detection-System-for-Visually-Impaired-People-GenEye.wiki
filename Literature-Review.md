@@ -18,7 +18,7 @@
 [[https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/algorithm-comparisons.png|alt=alg-comp]]
 
   </p>
-<li>SURF</li>
+<li><h2>SURF</h2></li>
 <p>The SURF method (Speeded Up Robust Features) is a fast and robust algorithm for local, similarity invariant representation and comparison of images. The main interest of the SURF approach lies in its fast computation of operators using box filters, thus enabling real-time applications such as tracking and object recognition.</p>
 
 <li><h2>2.2.2.1 CNN and RNN</h2>
@@ -26,19 +26,8 @@
      </li>
 </ul>
 <h2>2.2 Features</h2>
-<ul>
-  <li><h2>2.2.1 Money Recogniton</h2>
-    <ul>
-      
-    </ul>
-<br/><br/>
-  </li>
-  <li><h2>2.2.2 Surrounding Detection</h2>
-   
-  </li>
-<br/><br/>
-  <li><h2>2.2.3 Public Transport Detection</h2></li>
-</ul>
+
+    
 
 
 <h1>3. Similar Applications</h1>
