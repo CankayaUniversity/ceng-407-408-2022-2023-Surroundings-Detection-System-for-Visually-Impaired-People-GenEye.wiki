@@ -4,7 +4,7 @@
 - Computer Vision
 - Similar Applications
 - Potential Problems
-- Conclusion<
+- Conclusion
 
 
 
@@ -70,6 +70,8 @@ Give directions to a destination when asked, using GPS
 </ul>
 
 <h1>4. Potential Problems</h1>
+<p>Our project aims to use Machine Learning, Deep Learning and Computer Vision, a mobile platform may can't handle all the computation. Due to this fact, there may be some delay problems, which may be a big problem for the user.</p><br/>
+<p>To overcome this problem we may build a server for the calculation and prediction purposes.</p><br/>
 <h1>5. Conclusion</h1>
 <h2>References</h2>
 <p> [<a id="1">1</a>] Hendry, Rung-Ching Chen, Automatic License Plate Recognition via sliding-window darknet-YOLO deep learning, Image and Vision Computing, Volume 87, 2019, Pages 47-56, ISSN 0262-8856, https://doi.org/10.1016/j.imavis.2019.04.007.</p>
