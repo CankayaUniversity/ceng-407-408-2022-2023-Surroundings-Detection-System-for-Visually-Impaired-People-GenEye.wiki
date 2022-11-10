@@ -95,5 +95,4 @@ Give directions to a destination when asked, using GPS
 <p>[<a id="6">6</a>] M. H. Nugraha and D. Chahyati, "Tourism Object Detection Around Monumen Nasional (Monas) Using YOLO and RetinaNet," 2020 International Conference on Advanced Computer Science and Information Systems (ICACSIS), 2020, pp. 317-322, doi: 10.1109/ICACSIS51025.2020.9263240.</p>
 <p>[<a id= "7">7</a>] <a href = "https://shgtechnologies.com/" target = "_blank" >SHG Technologies Smart Vision Glasses</a></p>
 <p>[<a id = "8">8</a>] <a href = "https://youtu.be/Xe5RcJ1JY3c" target = "_blank">Dulight--Eyes for visually impaired</a></p>
-<p>[<a id = "9">9</a>] <a href = https://viso.ai/computer-vision/optical-character-recognition-ocr/>Optical Character Recognition (OCR)
-Read more at: https://viso.ai/computer-vision/optical-character-recognition-ocr/</a></p>
+<p>[<a id = "9">9</a>] <a href = https://viso.ai/computer-vision/optical-character-recognition-ocr/>Visio AI, Optical Character Recognition (OCR)</a></p>
