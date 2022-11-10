@@ -32,7 +32,7 @@
 
 <h1>3. Similar Applications</h1>
 <h3>Smart Vision Glasses by SHG Technologies</h3>
-<p>SMART VISION GLASSES is a wearable device for the blind/visually impaired using Artificial Intelligence, Machine Vision, and Machine Learning. The device has an electronic brain (artificial intelligence) which transforms their dark world into a more interactive, interesting and independent world. They can read their favourite book, catch up with the news on magazines and newspapers, students can write their exams without scribes and so much more.
+<p>SMART VISION GLASSES is a wearable device for the blind/visually impaired using Artificial Intelligence, Machine Vision, and Machine Learning. The device has an electronic brain (artificial intelligence) which transforms their dark world into a more interactive, interesting and independent world. They can read their favourite book, catch up with the news on magazines and newspapers, students can write their exams without scribes and so much more.[<a href="#7">7</a>]
 </p>
 <ul>
 <li>
@@ -72,4 +72,4 @@ REFERANS
 <p>[<a id="4">4</a>] Joseph Redmon, Santosh Divvala, Ross Girshick, Ali Farhadi. ‘You Only Look Once: Unified, Real-Time Object Detection’.</p>
 <p>[<a id="5">5</a>] Tsung-Yi Lin, Michael Maire, Serge Belongie, Lubomir Bourdev, Ross Girshick, James Hays, Pietro Perona, Deva Ramanan, C. Lawrence Zitnick, Piotr Dollár C. L. (2014, May 1). ‘Microsoft Coco: Common Objects in Context’.</p>
 <p>[<a id="6">6</a>] M. H. Nugraha and D. Chahyati, "Tourism Object Detection Around Monumen Nasional (Monas) Using YOLO and RetinaNet," 2020 International Conference on Advanced Computer Science and Information Systems (ICACSIS), 2020, pp. 317-322, doi: 10.1109/ICACSIS51025.2020.9263240.</p>
-<p>[<a href = "7">7</a>] SHG Technologies Smart Vision Glasses https://shgtechnologies.com/</p>
+<p>[<a href = "7">7</a>] SHG Technologies Smart Vision Glasses <a href = "https://shgtechnologies.com/">Go to website</a></p>
