@@ -26,7 +26,11 @@
      </li>
 </ul>
 <h2>2.2 Features</h2>
-
+<ul>
+<li><h2>2.2.1 Surrounding Detection</h2></li>
+<li><h2>2.2.2 Money Recognition and Calculation</h2></li>
+<li><h2>2.2.3 Public Transport Recognition</h2></li>
+</ul>
     
 
 
