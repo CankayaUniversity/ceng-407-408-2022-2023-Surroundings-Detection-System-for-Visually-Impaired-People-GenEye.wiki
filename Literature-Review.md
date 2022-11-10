@@ -43,7 +43,7 @@ In our daily lives visually impaired people are facing bunch of difficulties whi
      </li>
 </ul>
 <h1>3. Computer Vision</h1>
-<p>Computer vision is the field of computer science where the aim is to imitate human visual system for computers. We use deep learning algorithms to teach the computer about the objects of interest so that it will be able to recognize these objects in different environments. Using this teaching we can use a computer vision application to help visually impaired people.</p>
+<p>Computer vision is the field of computer science where the aim is to imitate human visual system for computers. We use deep learning algorithms to teach the computer about the objects of interest so that it will be able to recognize these objects in different environments. Using this teaching we can use a computer vision application to help visually impaired people [<a href="#10">10</a>].</p>
 <h2>3.1 Techniques</h2>
 <ul>
 <li><h2>3.1.1 Edge-Based Methods</h2></li>
