@@ -26,11 +26,7 @@
      </li>
 </ul>
 <h2>2.2 Features</h2>
-<ul>
-<li><h2>2.2.1 Surrounding Detection</h2></li>
-<li><h2>2.2.2 Money Detection</h2></li>
-<li><h2>2.2.3 Public Transport Recognition</h2></li>
-</ul>
+
     
 
 
@@ -54,7 +50,7 @@ Can talk in Indian regional languages such as Hindi, Tamil and Telugu
 <li> 
 Give directions to a destination when asked, using GPS
 </li>
-![SHG Technologies Pvt Ltd Product](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/media2.jpg)
+![SHG Technologies Pvt Ltd Product](./Documents/image-assets/media2.jpg)
 </ul>
 
 <h3>Dulight by Baidu</h3>
