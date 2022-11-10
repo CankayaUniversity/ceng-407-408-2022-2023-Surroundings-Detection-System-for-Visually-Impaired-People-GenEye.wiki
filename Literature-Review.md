@@ -31,7 +31,7 @@
 <h1>3. Computer Vision</h1>
 <h2>3.1 Techniques</h2>
 <ul>
-<li>Colour-Based Methods</li>
+<li><h2>3.1.1 Colour-Based Methods</h2></li>
 <p> Color-based methods utilize the 
 fact, that traffic signs are designed using a very limited 
 number of colors, which are usually contrasted to the 
