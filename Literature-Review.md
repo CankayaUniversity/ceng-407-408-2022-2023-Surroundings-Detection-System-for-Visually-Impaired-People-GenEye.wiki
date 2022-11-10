@@ -50,6 +50,7 @@ Can talk in Indian regional languages such as Hindi, Tamil and Telugu
 <li> 
 Give directions to a destination when asked, using GPS
 </li>
+![SHG Technologies Pvt Ltd Product](https://shgtechnologies.com/images/media2.jpg)
 </ul>
 REFERANS
 <h3>Dulight by Baidu</h3>
