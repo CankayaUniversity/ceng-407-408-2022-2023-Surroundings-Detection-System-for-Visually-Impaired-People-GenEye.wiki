@@ -27,6 +27,10 @@
 <li><h2>2.1.3 CNN and RNN</h2>
       <p>RNN and CNN are one of the two basic architectures of deep learning. RNN is used for problems expressed as time series. For example, audio processing, speech-to-text, text-to-speech, chatbot, machine translation, and text summarization. In the RNN structure, the information coming to the neural networks is associated with certain weight constants in the layers, resulting in an estimate. If we recall the CNN architecture, the neural network receives data of a certain size. Therefore, CNN is a deep learning algorithm that is generally used in image processing and takes images as input. This algorithm, which captures and classifies features (features) in images with different processes, consists of different layers.</p>
      </li>
+
+<li><h2>2.1.4 Tensor Flow</h2>
+      <p>TensorFlow is a free and open source software library for deep machine learning. It can be used for a number of tasks, but with a special focus on the training and the maintenance of deep neural networks. TensorFlow is a symbolic math library based in Phyton and the data acquisition and differentiable programming.</p>
+     </li>
 </ul>
 <h1>3. Computer Vision</h1>
 <h2>3.1 Techniques</h2>
