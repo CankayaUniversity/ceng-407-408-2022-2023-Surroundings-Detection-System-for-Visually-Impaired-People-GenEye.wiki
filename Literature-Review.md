@@ -52,7 +52,7 @@ Give directions to a destination when asked, using GPS
 </li>
 ![SHG Technologies Pvt Ltd Product](https://shgtechnologies.com/images/media2.jpg)
 </ul>
-REFERANS
+
 <h3>Dulight by Baidu</h3>
 <p>Dulight is a mobile application for the blind/visually impaired using Artificial Intelligence, computer vision. Dulight makes it possible for visually impared people to identify their surroundings and people around them.</p>
 <ul>
@@ -61,7 +61,7 @@ REFERANS
 <li>Can recoginze how much money does the user hold in their hands.</li>
 <li>Can recoginze faces of people around the user</li>
 </ul>
-REFERANS
+
 <h1>4. Potential Problems</h1>
 <h1>5. Conclusion</h1>
 
@@ -72,4 +72,5 @@ REFERANS
 <p>[<a id="4">4</a>] Joseph Redmon, Santosh Divvala, Ross Girshick, Ali Farhadi. ‘You Only Look Once: Unified, Real-Time Object Detection’.</p>
 <p>[<a id="5">5</a>] Tsung-Yi Lin, Michael Maire, Serge Belongie, Lubomir Bourdev, Ross Girshick, James Hays, Pietro Perona, Deva Ramanan, C. Lawrence Zitnick, Piotr Dollár C. L. (2014, May 1). ‘Microsoft Coco: Common Objects in Context’.</p>
 <p>[<a id="6">6</a>] M. H. Nugraha and D. Chahyati, "Tourism Object Detection Around Monumen Nasional (Monas) Using YOLO and RetinaNet," 2020 International Conference on Advanced Computer Science and Information Systems (ICACSIS), 2020, pp. 317-322, doi: 10.1109/ICACSIS51025.2020.9263240.</p>
-<p>[<a href = "7">7</a>] SHG Technologies Smart Vision Glasses <a href = "https://shgtechnologies.com/">Go to website</a></p>
+<p>[<a href = "7">7</a>] <a href = "https://shgtechnologies.com/">SHG Technologies Smart Vision Glasses</a></p>
+<p>[<a href = "8">8</a>] <a href = "https://youtu.be/Xe5RcJ1JY3c">Dulight--Eyes for visually impaired</a></p>
