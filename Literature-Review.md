@@ -73,7 +73,7 @@ REFERANS
 <h1>5. Conclusion</h1>
 
 <h2>References</h2>
-<p id="1">[1] Hendry, Rung-Ching Chen, Automatic License Plate Recognition via sliding-window darknet-YOLO deep learning, Image and Vision Computing, Volume 87, 2019, Pages 47-56, ISSN 0262-8856, https://doi.org/10.1016/j.imavis.2019.04.007.</p>
+<p> [<a id="1">1</a>] Hendry, Rung-Ching Chen, Automatic License Plate Recognition via sliding-window darknet-YOLO deep learning, Image and Vision Computing, Volume 87, 2019, Pages 47-56, ISSN 0262-8856, https://doi.org/10.1016/j.imavis.2019.04.007.</p>
 <p id="2">[2] G. A. R. Sanchez, “A Computer Vision-Based Banknote Recognition System for the Blind with an Accuracy of 98% on Smartphone Videos,” Journal of the Korea Society of Computer and Information, vol. 24, no. 6, pp. 67–72, Jun. 2019.</p>
 <p id="3">[3] Joseph Redmon, Santosh Divvala, Ross Girshick, Ali Farhadi; Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2016, pp. 779-788.</p>
 <p id="4">[4] Joseph Redmon, Santosh Divvala, Ross Girshick, Ali Farhadi. ‘You Only Look Once: Unified, Real-Time Object Detection’.</p>
