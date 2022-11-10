@@ -10,6 +10,12 @@
 
 <h2>Abstract</h2>
 <h1>1. Introduction</h1>
+<ul>
+   <p>
+In our daily lives visually impaired people are facing bunch of difficulties which is seriously affects their life. These people deserve to have an easy and secure life as people without visual difficulties. So in the end, we picked this challenge to be solved and help those people in distress. GenEye is a mobile project that visually impaired people would download into their phones. This app would inform them about their surroundings in order to make their lives safer and help them locate the stuff around them. Also financially, GenEye will help them to be aware of the amount of money which is transferred and used during trades. Based on these solutions and to the solutions for challenges may come, we want to achieve the completion of this project for the sake of people who need this.
+   </p>
+</ul>
+
 <h1>2. Machine Learning</h1>
 
 <h2>2.1 Techniques</h2>
