@@ -13,7 +13,7 @@
 <ul>
   <li><h2>2.1.1 YOLO (You Only Look Once) Algorithm</h2></li>
   <p>
-    YOLO is used in many object detection projects [<a href="#1">1</a>], [<a href="#2">2</a>], [<a href="#6">6</a>]. In our project we will use YOLO for its pre-trained object detection models and because it is very efficient for real time object detection [4]. Pre-trained models which detect objects like toothbrush, chair, bed [5] will be used for general object detection modes that will be added to our application. Median Hardiv Nugraha and Dina Chahyati created a mobile application using YOLO which helps tourists to identify or learn about the historical monuments. This application uses phone camera and voice commands of user which is similar to our project idea, and they obtained high accuracy and high performance on different datasets compared to Retinanet.
+    YOLO is used in many object detection projects [<a href="#1">1</a>], [<a href="#2">2</a>], [<a href="#6">6</a>]. In our project we will use YOLO for its pre-trained object detection models and because it is very efficient for real time object detection [<a href="#4">4</a>]. Pre-trained models which detect objects like toothbrush, chair, bed [<a href="#5">5</a>] will be used for general object detection modes that will be added to our application. Median Hardiv Nugraha and Dina Chahyati created a mobile application using YOLO which helps tourists to identify or learn about the historical monuments. This application uses phone camera and voice commands of user which is similar to our project idea, and they obtained high accuracy and high performance on different datasets compared to Retinanet.
   </p>
 </ul>
 <h2>2.2 Features</h2>
@@ -74,8 +74,8 @@ REFERANS
 
 <h2>References</h2>
 <p> [<a id="1">1</a>] Hendry, Rung-Ching Chen, Automatic License Plate Recognition via sliding-window darknet-YOLO deep learning, Image and Vision Computing, Volume 87, 2019, Pages 47-56, ISSN 0262-8856, https://doi.org/10.1016/j.imavis.2019.04.007.</p>
-<p id="2">[2] G. A. R. Sanchez, “A Computer Vision-Based Banknote Recognition System for the Blind with an Accuracy of 98% on Smartphone Videos,” Journal of the Korea Society of Computer and Information, vol. 24, no. 6, pp. 67–72, Jun. 2019.</p>
-<p id="3">[3] Joseph Redmon, Santosh Divvala, Ross Girshick, Ali Farhadi; Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2016, pp. 779-788.</p>
-<p id="4">[4] Joseph Redmon, Santosh Divvala, Ross Girshick, Ali Farhadi. ‘You Only Look Once: Unified, Real-Time Object Detection’.</p>
-<p id="5">[5] Tsung-Yi Lin, Michael Maire, Serge Belongie, Lubomir Bourdev, Ross Girshick, James Hays, Pietro Perona, Deva Ramanan, C. Lawrence Zitnick, Piotr Dollár C. L. (2014, May 1). ‘Microsoft Coco: Common Objects in Context’.</p>
-<p id="6">[6] M. H. Nugraha and D. Chahyati, "Tourism Object Detection Around Monumen Nasional (Monas) Using YOLO and RetinaNet," 2020 International Conference on Advanced Computer Science and Information Systems (ICACSIS), 2020, pp. 317-322, doi: 10.1109/ICACSIS51025.2020.9263240.</p>
+<p>[<a id="2">2</a>] G. A. R. Sanchez, “A Computer Vision-Based Banknote Recognition System for the Blind with an Accuracy of 98% on Smartphone Videos,” Journal of the Korea Society of Computer and Information, vol. 24, no. 6, pp. 67–72, Jun. 2019.</p>
+<p>[<a id="3">3</a>] Joseph Redmon, Santosh Divvala, Ross Girshick, Ali Farhadi; Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2016, pp. 779-788.</p>
+<p>[<a id="4">4</a>] Joseph Redmon, Santosh Divvala, Ross Girshick, Ali Farhadi. ‘You Only Look Once: Unified, Real-Time Object Detection’.</p>
+<p>[<a id="5">5</a>] Tsung-Yi Lin, Michael Maire, Serge Belongie, Lubomir Bourdev, Ross Girshick, James Hays, Pietro Perona, Deva Ramanan, C. Lawrence Zitnick, Piotr Dollár C. L. (2014, May 1). ‘Microsoft Coco: Common Objects in Context’.</p>
+<p>[<a id="6">6</a>] M. H. Nugraha and D. Chahyati, "Tourism Object Detection Around Monumen Nasional (Monas) Using YOLO and RetinaNet," 2020 International Conference on Advanced Computer Science and Information Systems (ICACSIS), 2020, pp. 317-322, doi: 10.1109/ICACSIS51025.2020.9263240.</p>
