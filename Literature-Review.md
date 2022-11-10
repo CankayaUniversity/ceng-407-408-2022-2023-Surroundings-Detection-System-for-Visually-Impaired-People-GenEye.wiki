@@ -43,6 +43,7 @@ In our daily lives visually impaired people are facing bunch of difficulties whi
      </li>
 </ul>
 <h1>3. Computer Vision</h1>
+<p>Computer vision is the field of computer science where the aim is to imitate human visual system for computers. We use deep learning algorithms to teach the computer about the objects of interest so that it will be able to recognize these objects in different environments. Using this teaching we can use a computer vision application to help visually impaired people.</p>
 <h2>3.1 Techniques</h2>
 <ul>
 <li><h2>3.1.1 Edge-Based Methods</h2></li>
@@ -113,3 +114,4 @@ Give directions to a destination when asked, using GPS
 <p>[<a id= "7">7</a>] <a href = "https://shgtechnologies.com/" target = "_blank" >SHG Technologies Smart Vision Glasses</a></p>
 <p>[<a id = "8">8</a>] <a href = "https://youtu.be/Xe5RcJ1JY3c" target = "_blank">Dulight--Eyes for visually impaired</a></p>
 <p>[<a id = "9">9</a>] <a href = https://viso.ai/computer-vision/optical-character-recognition-ocr/>Visio AI, Optical Character Recognition (OCR)</a></p>
+<p>[<a id = "10">10</a>] Huang, T. S. (1996). Computer Vision: Evolution and Promise. CERN Document Server. Retrieved from ((https://cds.cern.ch/record/400313))</p>
