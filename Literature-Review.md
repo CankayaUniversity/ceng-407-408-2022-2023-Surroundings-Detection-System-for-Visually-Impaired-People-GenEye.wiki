@@ -9,8 +9,14 @@
 <h1>1. Introduction</h1>
 <h1>2. Computer Vision</h1>
 
+<h2>2.1 Techniques</h2>
+<ul>
+  <li><h2>2.1.1 YOLO (You Only Look Once) Algorithm</h2></li>
+  <p>
+    YOLO is used in many object detection projects [1], [2], [6]. In our project we will use YOLO for its pre-trained object detection models and because it is very efficient for real time object detection [4]. Pre-trained models which detect objects like toothbrush, chair, bed [5] will be used for general object detection modes that will be added to our application. [Median Hardiv Nugraha](https://ieeexplore.ieee.org/author/37088561667) and Dina Chahyati created a mobile application using YOLO which helps tourists to identify or learn about the historical monuments. This application uses phone camera and voice commands of user which is similar to our project idea, and they obtained high accuracy and high performance on different datasets compared to Retinanet.
+  </p>
+</ul>
 <h2>2.2 Features</h2>
-
 <ul>
   <li><h2>2.2.1 Money Recogniton</h2>
     <ul>
