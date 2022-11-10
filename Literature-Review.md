@@ -108,6 +108,10 @@ Give directions to a destination when asked, using GPS
 <h1>6. Potential Problems</h1>
 <p>Our project aims to use Machine Learning, Deep Learning and Computer Vision, a mobile platform may can't handle all the computation. Due to this fact, there may be some delay problems, which can be a big problem for the user.</p><br/>
 <p>To overcome this problem we may build a server for the calculation and prediction purposes.</p><br/>
+
+<p>The object detection models may be too general for some specific scenes and this will cause detection rates to decrease.</p><br/>
+<p>If we detect any low detection performance for an object it will take some time to increase the number of data for that model and retrain it with these new data.</p><br/>
+
 <h1>7. Conclusion</h1>
 <h2>References</h2>
 <p> [<a id="1">1</a>] Hendry, Rung-Ching Chen, Automatic License Plate Recognition via sliding-window darknet-YOLO deep learning, Image and Vision Computing, Volume 87, 2019, Pages 47-56, ISSN 0262-8856, https://doi.org/10.1016/j.imavis.2019.04.007.</p>
