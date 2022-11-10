@@ -58,7 +58,7 @@ Give directions to a destination when asked, using GPS
 </ul>
 
 <h3>Dulight by Baidu</h3>
-<p>Dulight is a mobile application for the blind/visually impaired using Artificial Intelligence, computer vision. Dulight makes it possible for visually impared people to identify their surroundings and people around them.</p>
+<p>Dulight is a mobile application for the blind/visually impaired using Artificial Intelligence, computer vision. Dulight makes it possible for visually impared people to identify their surroundings and people around them.[<a href = "#8">8</a>]</p>
 <ul>
 <li>It recoginzes the objects and obstacles around the user</li>
 <li>It can recognize what kind of product the user holds in their hands.</li>
