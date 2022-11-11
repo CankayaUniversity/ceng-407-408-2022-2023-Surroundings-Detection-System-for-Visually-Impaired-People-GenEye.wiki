@@ -135,5 +135,5 @@ Give directions to a destination when asked, using GPS
 <p>[<a id="14">14</a>] R. Huang, J. Pedoeem and C. Chen, "YOLO-LITE: A Real-Time Object Detection Algorithm Optimized for Non-GPU Computers," 2018 IEEE International Conference on Big Data (Big Data), 2018, pp. 2503-2510, doi: 10.1109/BigData.2018.8621865.</p>
 <p>[<a id = "15">15</a>]Li Deng and Dong Yu (2014), "Deep Learning: Methods and Applications", Foundations and Trends® in Signal Processing: Vol. 7: No. 3–4, pp 197-387.
 <p>[<a id = "16">16</a>]<a href = "https://www.tensorflow.org/">https://www.tensorflow.org/</a></p>
-<p>[<a id = "17">17</a>]<a href = 
+<p>[<a id = "17">17</a>]Picton, P. (1994). What is a Neural Network?. In: Introduction to Neural Networks. Palgrave, London. https://doi.org/10.1007/978-1-349-13530-1_1
 <p>[<a id = "18">18</a>]S. Albawi, T. A. Mohammed and S. Al-Zawi, "Understanding of a convolutional neural network," 2017 International Conference on Engineering and Technology (ICET), 2017, pp. 1-6, doi: 10.1109/ICEngTechnol.2017.8308186.</p>
