@@ -64,6 +64,7 @@ detection</p>
 <h1>4. GenEye Features</h1>
 <ul>
 <p>There will be several features in our project mainly considering real time processing. GenEye will process the data that it gathered by observing that specific environment in real time. And this property will be applied mainly using YOLO algorithm. </p>
+<p> YOLO allows the development of object detection models which can work on non GPU devices [<a href = "#14">14</a>]. As we are developing a mobile application it will be a good idea to use this opportunity.</p>
 <li><h2>4.1 Surrounding Detection</h2></li>
 <p>In our surrounding detection system, when the user activates this mode, it will recognize the environment and inform the user about the dangers and specific things that the user has to pay attention to. This mode will mainly consider easing the way that users walk through in their daily lives. </p>
 <p>
@@ -133,3 +134,4 @@ Give directions to a destination when asked, using GPS
 <p>[<a id="11">11</a>] R. Kulkarni, S. Dhavalikar and S. Bangar, "Traffic Light Detection and Recognition for Self Driving Cars Using Deep Learning," 2018 Fourth International Conference on Computing Communication Control and Automation (ICCUBEA), 2018, pp. 1-4, doi: 10.1109/ICCUBEA.2018.8697819.</p>
 <p>[<a id="12">12</a>] Jones, N., Bartlett, H. E., & Cooke, R. (2019). An analysis of the impact of visual impairment on activities of daily living and vision-related quality of life in a visually impaired adult population. British Journal of Visual Impairment, 37(1), 50–63. <a href ="https://doi.org/10.1177/0264619618814071"> https://doi.org/10.1177/0264619618814071</a></p>
 <p>[<a id="13">13</a>] U. Franke and A. Ismail, "Recognition of bus stops through computer vision," IEEE IV2003 Intelligent Vehicles Symposium. Proceedings (Cat. No.03TH8683), 2003, pp. 650-655, doi: 10.1109/IVS.2003.1212989.</p>
+<p>[<a id="14">14</a>] R. Huang, J. Pedoeem and C. Chen, "YOLO-LITE: A Real-Time Object Detection Algorithm Optimized for Non-GPU Computers," 2018 IEEE International Conference on Big Data (Big Data), 2018, pp. 2503-2510, doi: 10.1109/BigData.2018.8621865.</p>
