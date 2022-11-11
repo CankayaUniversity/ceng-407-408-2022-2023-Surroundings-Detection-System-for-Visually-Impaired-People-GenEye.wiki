@@ -112,7 +112,7 @@ Give directions to a destination when asked, using GPS
 </ul>
 
 <h1>6. Potential Problems</h1>
-<p>Our project aims to use Machine Learning, Deep Learning and Computer Vision, a mobile platform may can't handle all the computation. Due to this fact, there may be some delay problems, which can be a big problem for the user.</p><br/>
+<p>Our project aims to use Machine Learning, Deep Learning and Computer Vision, a mobile platform may can't handle all the computation. Due to this fact, there may be some delay problems, which can be a big problem for the user.</p>
 <p>To overcome this problem we may build a server for the calculation and prediction purposes.</p><br/>
 
 <p>The object detection models may be too general for some specific scenes and this will cause detection rates to decrease.</p><br/>
