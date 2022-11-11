@@ -33,7 +33,7 @@ In our daily lives visually impaired people are facing bunch of difficulties whi
      </li>
 
 <li><h2>2.1.4 DistBelief</h2>
-      <p>From 2011, Google Brain developed DistBelief as a machine learning system based on deep learning in neural networks[a href = "#17">17</a>]. Its use in both research and commercial applications in various companies has grown rapidly. TensorFlow is the second generation system from Google Brain and was released in 2017. While the reference application runs on single devices, TensorFlow can run on multiple CPUs and GPUs.</p>
+      <p>From 2011, Google Brain developed DistBelief as a machine learning system based on deep learning in neural networks[<a href = "#17">17</a>]. Its use in both research and commercial applications in various companies has grown rapidly. TensorFlow is the second generation system from Google Brain and was released in 2017. While the reference application runs on single devices, TensorFlow can run on multiple CPUs and GPUs.</p>
      </li>
 
 <li><h2>2.1.5 TensorFlow</h2>
