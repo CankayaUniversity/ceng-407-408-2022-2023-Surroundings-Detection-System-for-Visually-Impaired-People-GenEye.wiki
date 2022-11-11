@@ -29,7 +29,7 @@ In our daily lives visually impaired people are facing bunch of difficulties whi
 <p>The SURF method (Speeded Up Robust Features) is a fast and robust algorithm for local, similarity invariant representation and comparison of images. The main interest of the SURF approach lies in its fast computation of operators using box filters, thus enabling real-time applications such as tracking and object recognition. SURF is used in similarity matching projects such as: [<a href="#2">2</a>]. This approach may be useful in our project's money recognition mode. An example of SURF algorithm on action is given below : </p> <br/> [[https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/surf.png]]
 
 <li><h2>2.1.3 CNN and RNN</h2>
-      <p>RNN and CNN are two basic architectures of deep learning. RNN is used for problems expressed as time series. For example, audio processing, speech-to-text, text-to-speech, chatbot, machine translation, and text summarization. In the RNN structure, the information coming to the neural networks is associated with certain weight constants in the layers, resulting in an estimate. If we recall the CNN architecture, the neural network receives data of a certain size. Therefore, CNN is a deep learning algorithm that is generally used in image processing and takes images as input. This algorithm, which captures and classifies features (features) in images with different processes, consists of different layers.</p>
+      <p>RNN and CNN are two basic architectures of deep learning[<a href = "#15">15</a>]. RNN is used for problems expressed as time series. For example, audio processing, speech-to-text, text-to-speech, chatbot, machine translation, and text summarization. In the RNN structure, the information coming to the neural networks is associated with certain weight constants in the layers, resulting in an estimate. If we recall the CNN architecture, the neural network receives data of a certain size. Therefore, CNN is a deep learning algorithm that is generally used in image processing and takes images as input. This algorithm, which captures and classifies features (features) in images with different processes, consists of different layers.</p>
      </li>
 
 <li><h2>2.1.4 DistBelief</h2>
@@ -37,7 +37,7 @@ In our daily lives visually impaired people are facing bunch of difficulties whi
      </li>
 
 <li><h2>2.1.5 TensorFlow</h2>
-      <p>TensorFlow is a free and open source software library for deep machine learning. It can be used for a number of tasks, but with a special focus on the training and the maintenance of deep neural networks. TensorFlow is a symbolic math library based in Phyton and the data acquisition and differentiable programming.</p>
+      <p>TensorFlow is a free and open source software library for deep machine learning. It can be used for a number of tasks, but with a special focus on the training and the maintenance of deep neural networks. TensorFlow is a symbolic math library based in Phyton and the data acquisition and differentiable programming. [<a href = "#16">16</a>]</p>
      </li>
 </ul>
 <h1>3. Computer Vision</h1>
@@ -133,3 +133,5 @@ Give directions to a destination when asked, using GPS
 <p>[<a id="12">12</a>] Jones, N., Bartlett, H. E., & Cooke, R. (2019). An analysis of the impact of visual impairment on activities of daily living and vision-related quality of life in a visually impaired adult population. British Journal of Visual Impairment, 37(1), 50–63. <a href ="https://doi.org/10.1177/0264619618814071"> https://doi.org/10.1177/0264619618814071</a></p>
 <p>[<a id="13">13</a>] U. Franke and A. Ismail, "Recognition of bus stops through computer vision," IEEE IV2003 Intelligent Vehicles Symposium. Proceedings (Cat. No.03TH8683), 2003, pp. 650-655, doi: 10.1109/IVS.2003.1212989.</p>
 <p>[<a id="14">14</a>] R. Huang, J. Pedoeem and C. Chen, "YOLO-LITE: A Real-Time Object Detection Algorithm Optimized for Non-GPU Computers," 2018 IEEE International Conference on Big Data (Big Data), 2018, pp. 2503-2510, doi: 10.1109/BigData.2018.8621865.</p>
+<p>[<a id = "15">15</a>]Li Deng and Dong Yu (2014), "Deep Learning: Methods and Applications", Foundations and Trends® in Signal Processing: Vol. 7: No. 3–4, pp 197-387.
+<p>[<a id = "16">16</a>]<a href = "https://www.tensorflow.org/">https://www.tensorflow.org/</a></p>
