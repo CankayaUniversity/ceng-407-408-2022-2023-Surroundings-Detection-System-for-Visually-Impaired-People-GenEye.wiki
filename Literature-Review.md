@@ -73,6 +73,7 @@ detection</p>
 <li><h2>4.3 Public Transport Recognition</h2></li>
 <p>In public transport recognition mode, it will detect the id of the bus by recognizing the number that is written on it. So it will help users to find the right bus that they wanted to take. This mode aims to help users by preventing mistaken road trips that they may experience throughout different routes. </p>
 <p> STR method can be a good help in the development of this mode since it can easily determine the writings in specific sections of an image. </p>
+<p> U. Franke and A. Ismail created a project [<a href = "#13">13</a>] that is for busses to precisely locate the position of bus stops. It gave us the idea of public transport recognition where user is able to learn which bus is near the bus stop by using our app.</p>
 </ul>
     
 
@@ -130,3 +131,4 @@ Give directions to a destination when asked, using GPS
 <p>[<a id = "10">10</a>] Huang, T. S. (1996). Computer Vision: Evolution and Promise. CERN Document Server. Retrieved from <a href=https://cds.cern.ch/record/400313>https://cds.cern.ch/record/400313</a></p>
 <p>[<a id="11">11</a>] R. Kulkarni, S. Dhavalikar and S. Bangar, "Traffic Light Detection and Recognition for Self Driving Cars Using Deep Learning," 2018 Fourth International Conference on Computing Communication Control and Automation (ICCUBEA), 2018, pp. 1-4, doi: 10.1109/ICCUBEA.2018.8697819.</p>
 <p>[<a id="12">12</a>] Jones, N., Bartlett, H. E., & Cooke, R. (2019). An analysis of the impact of visual impairment on activities of daily living and vision-related quality of life in a visually impaired adult population. British Journal of Visual Impairment, 37(1), 50–63. <a href ="https://doi.org/10.1177/0264619618814071"> https://doi.org/10.1177/0264619618814071</a></p>
+<p>[<a id="13">13</a>] U. Franke and A. Ismail, "Recognition of bus stops through computer vision," IEEE IV2003 Intelligent Vehicles Symposium. Proceedings (Cat. No.03TH8683), 2003, pp. 650-655, doi: 10.1109/IVS.2003.1212989.</p>
