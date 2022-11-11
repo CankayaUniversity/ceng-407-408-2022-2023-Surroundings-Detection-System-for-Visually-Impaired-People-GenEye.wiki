@@ -45,7 +45,12 @@ In our daily lives visually impaired people are facing bunch of difficulties whi
 <h2>3.1 Techniques</h2>
 <ul>
 <li><h2>3.1.1 Edge-Based Methods</h2></li>
-<br/>
+<p>
+Main property considered in this technique is segmentation. Segmentations is a defined section/s of one or more objects in an image. This section can be detected by the edges or the interiors of them. Edge-based method is one of the methods to determine segmentation. 
+There are two main steps that can be applied through this method. These are called Edge Detection and Edge Linking. In Edge Detection, it is important to find the pixels which are constructing edges of that specific object. Regarding this, there are many other methods that ease object detection. These can be exemplified as Laplace Operator, Sobel Operator etc. In addition to this, in edge linking, improvement of edge detection process is supervised. It is aimed to form the object by linking adjacent edges. This operation can be applied through two methods called Local Processing and Global Processing. In Local processing, gradient and direction is used in order to link the edges that are neighbours. If the edges which are specified beforehand have common or similar direction vector, then it means that they can be linked. Whereas in global processing, main point is using HOG transformation.[22]
+
+Advantages of using this method can be explained in two ways. One of them is that it simulates a similar work in the way that human brain works. Second one is that it can work with images containing powerful contrast, especially between the object and the background.
+</p> 
 <li><h2>3.1.1 Colour-Based Methods</h2></li>
 <p> Color-based methods utilize the 
 fact, that traffic signs are designed using a very limited 
