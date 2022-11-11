@@ -29,7 +29,7 @@ In our daily lives visually impaired people are facing bunch of difficulties whi
 <p>The SURF method (Speeded Up Robust Features) is a fast and robust algorithm for local, similarity invariant representation and comparison of images. The main interest of the SURF approach lies in its fast computation of operators using box filters, thus enabling real-time applications such as tracking and object recognition. SURF is used in similarity matching projects such as: [<a href="#2">2</a>]. This approach may be useful in our project's money recognition mode. An example of SURF algorithm on action is given below : </p> <br/> [[https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/surf.png]]
 
 <li><h2>2.1.3 CNN and RNN</h2>
-      <p>RNN and CNN are two basic architectures of deep learning[<a href = "#15">15</a>]. RNN is used for problems expressed as time series. For example, audio processing, speech-to-text, text-to-speech, chatbot, machine translation, and text summarization. In the RNN structure, the information coming to the neural networks is associated with certain weight constants in the layers, resulting in an estimate. If we recall the CNN architecture, the neural network receives data of a certain size. Therefore, CNN is a deep learning algorithm that is generally used in image processing and takes images as input. This algorithm, which captures and classifies features (features) in images with different processes, consists of different layers.</p>
+      <p>RNN and CNN [<a href = "#18">18</a>] are two basic architectures of deep learning[<a href = "#15">15</a>]. RNN is used for problems expressed as time series. For example, audio processing, speech-to-text, text-to-speech, chatbot, machine translation, and text summarization. In the RNN structure, the information coming to the neural networks is associated with certain weight constants in the layers, resulting in an estimate. If we recall the CNN architecture, the neural network receives data of a certain size. Therefore, CNN is a deep learning algorithm that is generally used in image processing and takes images as input. This algorithm, which captures and classifies features (features) in images with different processes, consists of different layers.</p>
      </li>
 
 <li><h2>2.1.4 DistBelief</h2>
@@ -37,7 +37,7 @@ In our daily lives visually impaired people are facing bunch of difficulties whi
      </li>
 
 <li><h2>2.1.5 TensorFlow</h2>
-      <p>TensorFlow is a free and open source software library for deep machine learning. It can be used for a number of tasks, but with a special focus on the training and the maintenance of deep neural networks. TensorFlow is a symbolic math library based in Phyton and the data acquisition and differentiable programming. [<a href = "#16">16</a>]</p>
+      <p>TensorFlow [<a href = "#16">16</a>] is a free and open source software library for deep machine learning. It can be used for a number of tasks, but with a special focus on the training and the maintenance of deep neural networks. TensorFlow is a symbolic math library based in Phyton and the data acquisition and differentiable programming.</p>
      </li>
 </ul>
 <h1>3. Computer Vision</h1>
@@ -137,3 +137,4 @@ Give directions to a destination when asked, using GPS
 <p>[<a id = "16">16</a>]<a href = "https://www.tensorflow.org/">https://www.tensorflow.org/</a></p>
 <p>[<a id = "17">17</a>]Picton, P. (1994). What is a Neural Network?. In: Introduction to Neural Networks. Palgrave, London. https://doi.org/10.1007/978-1-349-13530-1_1
 <p>[<a id = "18">18</a>]S. Albawi, T. A. Mohammed and S. Al-Zawi, "Understanding of a convolutional neural network," 2017 International Conference on Engineering and Technology (ICET), 2017, pp. 1-6, doi: 10.1109/ICEngTechnol.2017.8308186.</p>
+<p>[<a id = "19">19</a>]Tsoi, A.C. (1998). Recurrent neural network architectures: An overview. In: Giles, C.L., Gori, M. (eds) Adaptive Processing of Sequences and Data Structures. NN 1997. Lecture Notes in Computer Science, vol 1387. Springer, Berlin, Heidelberg. https://doi.org/10.1007/BFb0053993
