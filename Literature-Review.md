@@ -1,5 +1,4 @@
 ## Contents
-- Abstract
 - Introduction
 - Computer Vision
 - Similar Applications
@@ -8,7 +7,6 @@
 
 
 
-<h2>Abstract</h2>
 <h1>1. Introduction</h1>
 <ul>
    <p>
