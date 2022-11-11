@@ -33,7 +33,7 @@ In our daily lives visually impaired people are facing bunch of difficulties whi
      </li>
 
 <li><h2>2.1.4 DistBelief</h2>
-      <p>From 2011, Google Brain developed DistBelief as a machine learning system based on deep learning in neural networks. Its use in both research and commercial applications in various companies has grown rapidly. TensorFlow is the second generation system from Google Brain and was released in 2017. While the reference application runs on single devices, TensorFlow can run on multiple CPUs and GPUs.</p>
+      <p>From 2011, Google Brain developed DistBelief as a machine learning system based on deep learning in neural networks[a href = "#17">17</a>]. Its use in both research and commercial applications in various companies has grown rapidly. TensorFlow is the second generation system from Google Brain and was released in 2017. While the reference application runs on single devices, TensorFlow can run on multiple CPUs and GPUs.</p>
      </li>
 
 <li><h2>2.1.5 TensorFlow</h2>
@@ -135,3 +135,5 @@ Give directions to a destination when asked, using GPS
 <p>[<a id="14">14</a>] R. Huang, J. Pedoeem and C. Chen, "YOLO-LITE: A Real-Time Object Detection Algorithm Optimized for Non-GPU Computers," 2018 IEEE International Conference on Big Data (Big Data), 2018, pp. 2503-2510, doi: 10.1109/BigData.2018.8621865.</p>
 <p>[<a id = "15">15</a>]Li Deng and Dong Yu (2014), "Deep Learning: Methods and Applications", Foundations and Trends® in Signal Processing: Vol. 7: No. 3–4, pp 197-387.
 <p>[<a id = "16">16</a>]<a href = "https://www.tensorflow.org/">https://www.tensorflow.org/</a></p>
+<p>[<a id = "17">17</a>]<a href = 
+<p>[<a id = "18">18</a>]S. Albawi, T. A. Mohammed and S. Al-Zawi, "Understanding of a convolutional neural network," 2017 International Conference on Engineering and Technology (ICET), 2017, pp. 1-6, doi: 10.1109/ICEngTechnol.2017.8308186.</p>
