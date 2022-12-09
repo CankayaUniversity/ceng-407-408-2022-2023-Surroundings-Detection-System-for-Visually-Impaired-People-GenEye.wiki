@@ -218,5 +218,108 @@ Listing and briefly explaining dependencies and assumptions of our system.
 **Software:** In order to build our application we will require an IDE to write our code which will be Android Studio. Other than writing our code our application will require model training phases and usage of these models in our application. To train object detection models Python programming language will be used with various algorithms like YOLO. We will develop our mobile application using Java programming language. To train out object detection models we will use frameworks like darknet and libraries like Tensorflow. These training phases are long and require strong machines with GPU so we will also  use cloud computing to train our models for quality results in relatively shorter times.
 </p>
 
+<h1>3. Requirement Specification</h1>
+<h2>3.1. Interface Requirements</h2>
+<h3>3.1.1 User Interfaces</h3>
+<p>Our application and system will be in English. It should be easy to use for the visually impared. Whenever the user touches modes, the program must say what mode is being touched at that moment via text to speech. The buttons should be in different colors since, not every visually impared people are fully disabled. Due to this fact, it shall be a convenience if the buttons are in different vibrant colors.</p>
 
+<h3>3.1.2 Software Interfaces</h3>
+<p>The program will be developed to enhance the visually impaired people's daily lives. So we used Android Studio [3] with the Chaquopy Python SDK plugin [2] to get access to Python libraries. With the help of YOLO [4] the required objects will be identified and brought to voice by a Text to Speech tool. There will be text-to-speech to inform our users and speech-to-text to get our users required objects. For speech-to-text we are planning to use Automatic Speech Recognition(ASR) to process the voice. In ASR, an audio fire or speech spoken to a microphone is processed and converted to text.</p>
 
+<h2>3.2. Detailed Description of Functional Requirements</h2>
+<h3>3.2.1 Use Cases</h3>
+<p>All use cases are briefly explained in the below table
+</p>
+
+<table>
+    <tr>
+        <th>
+            Use Case Title
+        </th>
+        <th>
+            Description
+        </th>
+    </tr>
+    <tr>
+        <td>
+            Open Application
+        </td>
+        <td>
+            Application starts.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Choose Mode
+        </td>
+        <td>
+            System starts the mode that has been selected.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Exit Application
+        </td>
+        <td>
+            System closes the program due to User’s action.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Input Voice
+        </td>
+        <td>
+            Application, use User’s smartphone’s microphone to get voice input.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Capture Video
+        </td>
+        <td>
+            Receive environmental information as pixels
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Detect Object
+        </td>
+        <td>
+            Checking each frame for the searched object.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Detect Obstacle
+        </td>
+        <td>
+            Checking each frame for an obstacle.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Determine Object on Screen
+        </td>
+        <td>
+            GenEye will keep track of the object that is required by the user.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Text to Speech
+        </td>
+        <td>
+            GenEye guides the user by voice or warns the user from an obstacle.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Set Object Label
+        </td>
+        <td>
+            System get a voice input for a object label
+        </td>
+    </tr>
+</table>
+
+<h2>3.2.2. Use Case Diagram</h2>
