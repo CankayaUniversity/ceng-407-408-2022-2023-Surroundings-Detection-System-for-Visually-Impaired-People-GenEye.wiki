@@ -1,6 +1,6 @@
 # 1.Introduction
 Gen-Eye is a mobile application that will be used by visually impaired people to help with daily activities. Our app will be able to detect obstacles using various algorithms and device resources in the user's way and warn the user with voice guidance. Device resources include speakers, microphone and camera. Through these resources the user will be able to communicate with the application and the application will be able to warn the user about the environment. Algorithms include YOLO, SURF, CNN and RNN; these algorithms can be used for training object detection models. After training these models we  can use these models in our application to detect daily objects through the user's phone camera. This application can be a helpful tool for visually impaired people because it is easy to access to people with a phone with a camera. Main reason this application is required is that people with any kind of visual impairment has dependency on other people for some daily activities and for their safety. Our application will decrease the need for other people to do these activities and increase their safety during daily activities like walking.
-<h3><b>1.1 Purpose of This Document</b></h3>
+<h3><b>1.1. Purpose of This Document</b></h3>
 <p>In this project, our goal is to develop a system that helps the visually impaired people during their daily life. This mobile app will enhance their way of being aware of their surroundings. If we need to go into the details of its features, It detects the required stuff that the user wants to find, it will inform the user about their surroundings and grant them a more safe and secure life. With these planned features GenEye will provide an easy life to the visually impaired people. While doing the project, we design to provide diverse software requirements such as Machine Learning, Computer Vision, YOLO Algorithm, SURF,(to be added). For the continuation of the project, we  are planning to test its Computer Vision with YOLO to recognize the required objects. If the object is recognized, GenEye will inform the user by voice. In short, GenEye will enhance the life of visually impaired people and this SRS document contains the project and software requirements for GenEye.</p>
 <h3><b>1.2. Intended Audience and Reading Suggestions</b></h3>
 <p>This document is Software Requirement Specification report, which is intended for domain experts, software/computer engineers, developers, testers, and project managers. There is another document which we prepared beforehand, Literature View, which is also helpful to understand the concepts, algorithms, techniques covering our project. It also provides an extensive glance about the project. Other than this, this document will provide information about what the software will do and how it will be expected to perform. And It also gives insight into what sort of functionalities the product needs to address for all the stakeholders. </p>
@@ -19,7 +19,7 @@ Our system will include:
 * Voice warning and notification system
 </p>
 
-<h3>1.4 Glossary</h3>
+<h3>1.4. Glossary</h3>
 <table>
     <tr>
         <th>
@@ -121,8 +121,8 @@ Our system will include:
 
 
 <h1> 2. Overall Description</h1>
-<h2> Product Perspective</h2>
-<h3> System Interfaces</h3>
+<h2> 2.1. Product Perspective</h2>
+<h3> 2.1.1. System Interfaces</h3>
 <p> In our system our software will communicate with mobile phone’s camera and microphone. Firstly, our application will receive user’s environment information from the phone camera then feed this information to object detection model to find objects of interest. Microphone will be used to receive voice commands from the user to understand and act according to these commands.</p>
 <h3>User Interfaces</h3>
 <p> Our application will consist of simple and easy to use user interfaces so that user will be able to use our app even with high visual impairment. When the application starts there will be only two options presented to the user, these are “Object Detection Mode” and “Obstacle Detection Mode”. Users will be informed about their choice. If they enter to “Object Detection Mode” user is required to choose the object they want to find, at this stage user will be allowed to select their decision with voice input but also they will have the option to select it from a list of possible options.
@@ -163,7 +163,7 @@ Our system includes multiple software subsystems and multiple computer science c
         </td>
     </tr>
 </table>
-<h2> Product Functions </h2>
+<h2>2.2. Product Functions </h2>
 
 <h4><b> 2.2.1. Object Identification </b></h4>
 <p>Our system is mainly dependent on object identification. Program should understand the difference between an object and the background from the footage to work. It does it by finding the color  difference between the pixels in the footage, after that program separates these pixels and understands the objects.</p>
