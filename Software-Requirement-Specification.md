@@ -322,4 +322,4 @@ Listing and briefly explaining dependencies and assumptions of our system.
     </tr>
 </table>
 
-<h2>3.2.2. Use Case Diagram</h2>
+<h3>3.2.2. Use Case Diagram</h3>
