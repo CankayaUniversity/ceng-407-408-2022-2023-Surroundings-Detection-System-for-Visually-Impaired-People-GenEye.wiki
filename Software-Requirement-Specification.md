@@ -348,3 +348,31 @@ Listing and briefly explaining dependencies and assumptions of our system.
 <h4>3.2.3.8. Determine Object on The Frames</h4>
 <h4>3.2.3.9. Text to Speech</h4>
 <h4>3.2.3.10. Set Object Label</h4>
+
+
+<h1> 4. References</h1>
+[1] Hutmacher F. Why Is There So Much More Research on Vision Than on Any Other Sensory Modality? Front Psychol. 2019 Oct 4;10:2246. doi: 10.3389/fpsyg.2019.02246. PMID: 31636589; PMCID: PMC6787282.
+<br><br>
+[2] Chaquopy Python SDK for Android. [Online]. Available : 
+<a href="https://chaquo.com/chaquopy/"> https://chaquo.com/chaquopy </a>
+<br><br>
+[3] Meet Android Studio. [Online]. Available :
+<a href=" https://developer.android.com/studio/intro">https://developer.android.com/studio/intro</a>
+<br><br>
+[4] YOLO : Real-Time Object Detection. [Online]. Available : 
+<a href="https://pjreddie.com/darknet/yolo/"> https://pjreddie.com/darknet/yolo/ </a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
