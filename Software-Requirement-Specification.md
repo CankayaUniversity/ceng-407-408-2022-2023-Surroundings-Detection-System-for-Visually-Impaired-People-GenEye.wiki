@@ -171,11 +171,26 @@ Our system includes multiple software subsystems and multiple computer science c
 <p>There is only one actor in our system: Visually impaired user.</p>
 <h3>2.3.1 Visually Impaired User</h3>
 <p>Visually impaired users will not have to login or register to use our application. Only requirement from the user is to download the application and start using it. Tasks are given below:
-</br>
-*  Open the application
-*  Point the camera
-*  Give voice inputs to the machine
 
+* Open the application
+* Point the camera
+* Give voice inputs to the machine
 </p>
 
+<h2>2.4 Operating Environment</h2>
+<p>In this section, it is explained what environment the application needs to be able to run.
+
+* The device must have a camera in order to process frames and detect objects.
+* Device should operate within an Android 11+ operating system.
+</p>
+<h2>2.5 Constraints</h2>
+<p>Our program mainly depends on video functions and user’s interactions. If there is any damage or malfunction in a smartphone's camera or user doesn’t use the program efficiently enough it will affect the program significantly. There are some scenarios such as:
+
+* Weather conditions can affect camera such as foggy weathers or hurricanes. System should warn the user about the camera's condition.
+* System should detect objects and obstacles in seconds to work in the proper way. If any malfunction system should warn the user.
+* System can misidentify some objects in the environment as intended objects. System should warn the user about these objects.
+* System might not be able to see transparent objects such as glass or  some plastics.
+* User’s smartphone should have minimum requirements for the program in hardware and software. 
+
+</p>
 
