@@ -172,9 +172,9 @@ Our system includes multiple software subsystems and multiple computer science c
 <h3>2.3.1 Visually Impaired User</h3>
 <p>Visually impaired users will not have to login or register to use our application. Only requirement from the user is to download the application and start using it. Tasks are given below:
 </br>
-* Open the application
-* Point the camera
-* Give voice inputs to the machine
+*  Open the application
+*  Point the camera
+*  Give voice inputs to the machine
 
 </p>
 
