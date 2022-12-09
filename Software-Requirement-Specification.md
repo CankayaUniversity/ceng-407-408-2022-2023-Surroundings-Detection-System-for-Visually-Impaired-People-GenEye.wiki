@@ -126,7 +126,41 @@ Our system will include:
 <p> Our application will consist of simple and easy to use user interfaces so that user will be able to use our app even with high visual impairment. When the application starts there will be only two options presented to the user, these are “Object Detection Mode” and “Obstacle Detection Mode”. Users will be informed about their choice. If they enter to “Object Detection Mode” user is required to choose the object they want to find, at this stage user will be allowed to select their decision with voice input but also they will have the option to select it from a list of possible options.
 
 Our system includes multiple software subsystems and multiple computer science concepts like Machine Learning, Deep Learning and Computer Vision. Due to the multiplicity of concepts, we will be using different programming languages such as Python and Java. In addition, we are planning to introduce this system as a mobile application, we will use Android Studio as our primary IDE. For Python scripts other IDEs may be used. In this section, it is summarized what features are included and what those features will do. This project aims to run on Android 11+ mobile phones. Any camera or hardware that are running on Android 11+ will suffice. Our project has 2 modes. Which are Object Detection and Obstacle Detection. For both modes, we will be using Computer Vision, Machine Learning algorithms and Speech to Text / Text to Speech tools to identify objects and inform the user about it.
+</p><br/>
+<p>In the table below, it is stated what modes the project consists of, a brief explanation and which software tools will be used.
 </p>
+
+<table>
+    <tr>
+        <th>Task</th>
+        <th>Description</th>
+        <th>Software Tools</th>
+    </tr>
+    <tr>
+        <td>Object Detection</td>
+        <td>System shall detect objects inputted by the user and give a feedback if the object is in sight of the camera</td>
+        <td>
+            <ul>
+                <li>Python</li>
+                <li>Java</li>
+                <li>Android Studio</li>
+                <li>Chaquopy</li>
+            </ul>
+        </td>
+    </tr>
+    <tr>
+        <td>Obstacle Detection</td>
+        <td>System should detect objects which visually impared people should watch out for.</td>
+        <td>
+            <ul>
+                <li>Python</li>
+                <li>Java</li>
+                <li>Android Studio</li>
+                <li>Chaquopy</li>
+            </ul>
+        </td>
+    </tr>
+</table>
 <h2> Product Functions </h2>
 <h4><b> 4- Environmental Scan </b></h4>
 <p>Environmental scan will be used for searching objects in the user’s environment. This process requires a mobile phone with a sufficient camera. When the user opens the application two options will be presented. First option is obstacle detection. For this option, the user will direct the phone to the  direction that he/she will be walking. Phone camera will get the environment as image inputs and give responses according to the environment whether there is an obstacle in the user’s way or not. Second option is object detection. When a user selects this option he/she will have to select the object to be searched for then the environmental scan begins. During the scanning user will sweep through his/her environment to find the object of interest. If the object that is being searched is detected during this sweeping operation then the response will be given as a voice output. Otherwise there will be no response to the user.</p>
