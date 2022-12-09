@@ -323,3 +323,5 @@ Listing and briefly explaining dependencies and assumptions of our system.
 </table>
 
 <h3>3.2.2. Use Case Diagram</h3>
+<h4>3.2.2.1. General Diagram</h4>
+<img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/tree/main/Documents/image-assets/General-Diagram.png>
