@@ -332,8 +332,11 @@ Listing and briefly explaining dependencies and assumptions of our system.
 <img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/obs%20detect%20diagram.jpg>
 
 <h3>3.2.3 Use Cases</h3>
+---
 <h4>3.2.3.1. Open Application</h4>
+<img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/Open-Application-Table.png>
 <h4>3.2.3.2. Select Detection Mode</h4>
+<img src =https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/Select-Detection-Table.png>
 <h4>3.2.3.3. Exit Application</h4>
 <h4>3.2.3.4. Input Voice</h4>
 <h4>3.2.3.5. Capture Video</h4>
