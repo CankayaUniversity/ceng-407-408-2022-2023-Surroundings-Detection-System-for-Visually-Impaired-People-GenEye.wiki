@@ -19,7 +19,98 @@ Our system will include:
 * Voice warning and notification system
 </p>
 
-<h1> ..Overall Description</h1>
+<h3>1.4 Glossary</h3>
+<table>
+    <tr>
+        <th>
+            Term
+        </th>
+        <th>
+            Definition
+        </th>
+    </tr>
+    <tr>
+        <td>
+            Actor
+        </td>
+        <td>
+            An Actor can be an user or another software system that interacts with the main system
+        </td>
+    </tr>
+    <tr>
+        <td>
+            User
+        </td>
+        <td>
+            Users are visually impared people who seeks help and uses this application
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Java
+        </td>
+        <td>
+            Java is an Object Oriented Programming Language and computing platform first released by Sun Microsystems in 1995
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Python
+        </td>
+        <td>
+            Python is an interpreted, object-oriented, high-level programming language.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Software Requirement Specification (SRS)
+        </td>
+        <td>
+            A document that describes what the software will do and how it will be expected to perform.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Android
+        </td>
+        <td>
+            Android is a mobile operating system based on a modified version of the Linux kernel and other open-source software, designed primarily for touchscreen mobile devices such as smartphones and tablets
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Android Studio
+        </td>
+        <td>
+            Android Studio provides a unified environment where you can build apps for Android phones, tablets, Android Wear, Android TV, and Android Auto.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Object Detection
+        </td>
+        <td>
+            Computer Vision is a subfield of Artificial Intelligence that makes systems see and identify objects using digital images, videos and other visual inputs.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Machine Learning
+        </td>
+        <td>
+            Machine Learning is a branch of Computer Science and Artificial Intelligence which tries to imitate human learning using algorithms.
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Chaquopy
+        </td>
+        <td>
+            Chaquopy makes it possible to include and run Python scripts inside of a mobile application.
+        </td>
+    </tr>
+</table>
+<h1> 2. Overall Description</h1>
 <h2> Product Perspective</h2>
 <h3> System Interfaces</h3>
 <p> In our system our software will communicate with mobile phone’s camera and microphone. Firstly, our application will receive user’s environment information from the phone camera then feed this information to object detection model to find objects of interest. Microphone will be used to receive voice commands from the user to understand and act according to these commands.</p>
