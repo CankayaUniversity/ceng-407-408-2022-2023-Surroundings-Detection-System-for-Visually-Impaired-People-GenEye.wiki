@@ -4,7 +4,22 @@ Gen-Eye is a mobile application that will be used by visually impaired people to
 <p>In this project, our goal is to develop a system that helps the visually impaired people during their daily life. This mobile app will enhance their way of being aware of their surroundings. If we need to go into the details of its features, It detects the required stuff that the user wants to find, it will inform the user about their surroundings and grant them a more safe and secure life. With these planned features GenEye will provide an easy life to the visually impaired people. While doing the project, we design to provide diverse software requirements such as Machine Learning, Computer Vision, YOLO Algorithm, SURF,(to be added). For the continuation of the project, we  are planning to test its Computer Vision with YOLO to recognize the required objects. If the object is recognized, GenEye will inform the user by voice. In short, GenEye will enhance the life of visually impaired people and this SRS document contains the project and software requirements for GenEye.</p>
 <h3><b>1.2. Intended Audience and Reading Suggestions</b></h3>
 <p>This document is Software Requirement Specification report, which is intended for domain experts, software/computer engineers, developers, testers, and project managers. There is another document which we prepared beforehand, Literature View, which is also helpful to understand the concepts, algorithms, techniques covering our project. It also provides an extensive glance about the project. Other than this, this document will provide information about what the software will do and how it will be expected to perform. And It also gives insight into what sort of functionalities the product needs to address for all the stakeholders. </p>
-<h1> Overall Description</h1>
+
+<h3><b>1.3. Scope of the Project</b></h3>
+<p> In our daily life, Vision is important for us to comprehend the environment. In addition to this, humans’ vision has 87% ratio of understanding the perception [1]. Unfortunately, visually impaired people have  major obstacles in their ways. They encounter different kinds of setbacks too. There are some solutions for their problems but those are usually inefficient or insufficient for visually impaired people. 
+	
+The reason behind GenEye is  to create a better solution for visually impared to use in their smartphones which can be easily accessible and simple to use. Furthermore, GenEye will have Machine Learning algorithms to improve itself and understand the surroundings. GenEye will have a server system easily accessible for image processing systems and data banks. 
+	
+There are two main features in the system that we offer our users to utilize, these are object detection and obstacle detection. Users can use object detection while they are filming a video footage. Users will say the name of the object they are required to find and the system will inform users with a voice message when it finds the object that the user required. With the program’s guidance users should match up the required object by center of the screen which will help them to realize the exact direction of the object. Secondly, the obstacle detection feature also works as real time streaming footage. To be more precise, the program will enhance the visually impaired users during their daily walk routine by notifying them of their surroundings such as when they come to an obstacle, the program will warn the user with voice warning.
+<br/>
+<br/>
+Our system will include:
+* Object detection for Users’ required objects
+* Obstacle detection for User’s daily routine
+* Voice warning and notification system
+</p>
+
+<h1> ..Overall Description</h1>
 <h2> Product Perspective</h2>
 <h3> System Interfaces</h3>
 <p> In our system our software will communicate with mobile phone’s camera and microphone. Firstly, our application will receive user’s environment information from the phone camera then feed this information to object detection model to find objects of interest. Microphone will be used to receive voice commands from the user to understand and act according to these commands.</p>
@@ -18,4 +33,5 @@ Our system includes multiple software subsystems and multiple computer science c
 <p>Environmental scan will be used for searching objects in the user’s environment. This process requires a mobile phone with a sufficient camera. When the user opens the application two options will be presented. First option is obstacle detection. For this option, the user will direct the phone to the  direction that he/she will be walking. Phone camera will get the environment as image inputs and give responses according to the environment whether there is an obstacle in the user’s way or not. Second option is object detection. When a user selects this option he/she will have to select the object to be searched for then the environmental scan begins. During the scanning user will sweep through his/her environment to find the object of interest. If the object that is being searched is detected during this sweeping operation then the response will be given as a voice output. Otherwise there will be no response to the user.</p>
 <h4><b> 7- Warning System </b></h4>
 <p>Warning system will be used for obstacle detection part of our project. It will consist of three different warning levels. These are low, medium and high level warnings. A low level warning is a warning that is not very threatening and probably a false alarm. If a medium level threat warning is produced then the user should be careful and probably consider taking a different route to their destination. High level warning means the user might get injured if he/she keeps going in the same direction. These warnings will be provided to the user through voice output with proper guidance.</p>
+
 
