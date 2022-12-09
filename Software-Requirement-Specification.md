@@ -164,10 +164,19 @@ Our system includes multiple software subsystems and multiple computer science c
     </tr>
 </table>
 <h2> Product Functions </h2>
-<h4><b> 4- Environmental Scan </b></h4>
+
+<h4><b> 2.2.1. Object Identification </b></h4>
+<p>Our system is mainly dependent on object identification. Program should understand the difference between an object and the background from the footage to work. It does it by finding the color  difference between the pixels in the footage, after that program separates these pixels and understands the objects.</p>
+<h4><b> 2.2.2 Environmental Scan </b></h4>
 <p>Environmental scan will be used for searching objects in the user’s environment. This process requires a mobile phone with a sufficient camera. When the user opens the application two options will be presented. First option is obstacle detection. For this option, the user will direct the phone to the  direction that he/she will be walking. Phone camera will get the environment as image inputs and give responses according to the environment whether there is an obstacle in the user’s way or not. Second option is object detection. When a user selects this option he/she will have to select the object to be searched for then the environmental scan begins. During the scanning user will sweep through his/her environment to find the object of interest. If the object that is being searched is detected during this sweeping operation then the response will be given as a voice output. Otherwise there will be no response to the user.</p>
-<h4><b> 7- Warning System </b></h4>
-<p>Warning system will be used for obstacle detection part of our project. It will consist of three different warning levels. These are low, medium and high level warnings. A low level warning is a warning that is not very threatening and probably a false alarm. If a medium level threat warning is produced then the user should be careful and probably consider taking a different route to their destination. High level warning means the user might get injured if he/she keeps going in the same direction. These warnings will be provided to the user through voice output with proper guidance.</p>
+<h4><b>2.2.3. Guidance System</b></h4>
+<p>Guidance System is one of the most significant systems of the GenEye which will help the user to identify the place of the required object with the help of Notification System. To do so, the program will try to guide the user to centralize the required object on the screen with notifications which will grant them the exact direction of the object to know its location.</p>
+<h4><b>2.2.4. Notification System</b></h4>
+<p>Notification system is one of the subsystems of the Object Detection which will help and tell the user to find or know the location of their required object. notification system will inform the user with voice when the required object is detected on the camera. Also, the notification system will aid the user by voice to find their required object during the guidance system.</p>
+<h4><b>2.2.5. Search by Voice Input </b></h4>
+<p>Users should be able to tell the system what they are looking for via speech to text methodology. System should understand the speech input and convert it to a string. Thus, the system knows exactly what to search for.</p>
+<h4><b>2.2.6. Level of Threat</b></h4>
+<p>As a part of the warning system, it is possible to observe that the level of the warning becomes intensified if the intended object/obstacle is coming closer in the sight of the camera.</p>
 
 <h2>2.3 User Classes and Characteristics</h2>
 <p>There is only one actor in our system: Visually impaired user.</p>
