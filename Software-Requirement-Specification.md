@@ -341,7 +341,9 @@ Listing and briefly explaining dependencies and assumptions of our system.
 <h4>3.2.3.4. Input Voice</h4>
 <img src = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/Input_Voice_Use_Case.jpg">
 <h4>3.2.3.5. Capture Video</h4>
+<img src = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/Capture_Video.jpg">
 <h4>3.2.3.6. Object Detection</h4>
+<img src = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/Object-Detection-Use-Case.jpg">
 <h4>3.2.3.7. Detect Obstacle</h4>
 <h4>3.2.3.8. Determine Object on The Frames</h4>
 <h4>3.2.3.9. Text to Speech</h4>
