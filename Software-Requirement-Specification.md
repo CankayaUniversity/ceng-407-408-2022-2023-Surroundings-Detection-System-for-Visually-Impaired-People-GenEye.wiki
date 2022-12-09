@@ -251,7 +251,7 @@ Listing and briefly explaining dependencies and assumptions of our system.
     </tr>
     <tr>
         <td>
-            Choose Mode
+            Select Detection Mode
         </td>
         <td>
             System starts the mode that has been selected.
@@ -330,3 +330,15 @@ Listing and briefly explaining dependencies and assumptions of our system.
 <img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/Object-Detection.jpg>
 <h4>3.2.2.3. Obstacle Detection</h4>
 <img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/obs%20detect%20diagram.jpg>
+
+<h3>3.2.3 Use Cases</h3>
+<h4>3.2.3.1. Open Application</h4>
+<h4>3.2.3.2. Select Detection Mode</h4>
+<h4>3.2.3.3. Exit Application</h4>
+<h4>3.2.3.4. Input Voice</h4>
+<h4>3.2.3.5. Capture Video</h4>
+<h4>3.2.3.6. Object Detection</h4>
+<h4>3.2.3.7. Detect Obstacle</h4>
+<h4>3.2.3.8. Determine Object on The Frames</h4>
+<h4>3.2.3.9. Text to Speech</h4>
+<h4>3.2.3.10. Set Object Label</h4>
