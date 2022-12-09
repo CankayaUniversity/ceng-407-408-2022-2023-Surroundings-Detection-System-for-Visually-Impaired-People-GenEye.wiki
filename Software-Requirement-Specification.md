@@ -350,7 +350,7 @@ Listing and briefly explaining dependencies and assumptions of our system.
 <img src = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/8.png">
 
 <h4>3.2.3.9. Text to Speech</h4>
-<img src = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/9.png">
+<img src = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/9-yeni.png">
 
 <h4>3.2.3.10. Set Object Label</h4>
 <img src = "https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/10.png">
