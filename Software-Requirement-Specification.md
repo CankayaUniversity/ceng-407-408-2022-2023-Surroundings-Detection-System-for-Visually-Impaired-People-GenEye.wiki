@@ -325,3 +325,7 @@ Listing and briefly explaining dependencies and assumptions of our system.
 <h3>3.2.2. Use Case Diagram</h3>
 <h4>3.2.2.1. General Diagram</h4>
 <img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/General-Diagram.png>
+<h4>3.2.2.2. Object Detection</h4>
+<img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/Object-Detection.jpg>
+<h4>3.2.2.3. Obstacle Detection</h4>
+<img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/obs%20detect%20diagram.jpg>
