@@ -118,6 +118,8 @@ Our system will include:
         </td>
     </tr>
 </table>
+
+
 <h1> 2. Overall Description</h1>
 <h2> Product Perspective</h2>
 <h3> System Interfaces</h3>
@@ -191,6 +193,21 @@ Our system includes multiple software subsystems and multiple computer science c
 * System can misidentify some objects in the environment as intended objects. System should warn the user about these objects.
 * System might not be able to see transparent objects such as glass or  some plastics.
 * User’s smartphone should have minimum requirements for the program in hardware and software. 
-
 </p>
+
+<h2>2.6 Dependencies and Assumptions</h2>
+
+<p>
+Listing and briefly explaining dependencies and assumptions of our system.
+<br/><br/>
+**Environment Conditions:** Our application doesn’t require any specific environment to work in as long as user and devices can survive.
+<br/><br/>
+**Operating System:** Our system is designed primarily for mobile usage where the system will require usage of the phone's camera. Any android version 4.4.x or higher will be sufficient to run our application so that most phones will be able to run our application and satisfying results can be obtained by users.
+<br/><br/>
+**Hardware:** System requires usage of two hardware components. These are the phone's camera and microphone. Phone should at least have an 8 megapixel camera so that the image quality is not reduced too much. The microphone is sufficient if it can receive voice input that is understandable by the system.
+<br/><br/>
+**Software:** In order to build our application we will require an IDE to write our code which will be Android Studio. Other than writing our code our application will require model training phases and usage of these models in our application. To train object detection models Python programming language will be used with various algorithms like YOLO. We will develop our mobile application using Java programming language. To train out object detection models we will use frameworks like darknet and libraries like Tensorflow. These training phases are long and require strong machines with GPU so we will also  use cloud computing to train our models for quality results in relatively shorter times.
+</p>
+
+
 
