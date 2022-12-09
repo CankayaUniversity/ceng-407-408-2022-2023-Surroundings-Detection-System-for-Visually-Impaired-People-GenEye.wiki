@@ -95,6 +95,14 @@ Our system will include:
     </tr>
     <tr>
         <td>
+            Computer Vision
+        </td>
+        <td>
+            Computer Vision is a subfield of Artificial Intelligence that makes systems see and identify objects using digital images, videos and other visual inputs.
+        </td>
+    </tr>
+    <tr>
+        <td>
             Machine Learning
         </td>
         <td>
