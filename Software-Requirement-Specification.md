@@ -133,4 +133,15 @@ Our system includes multiple software subsystems and multiple computer science c
 <h4><b> 7- Warning System </b></h4>
 <p>Warning system will be used for obstacle detection part of our project. It will consist of three different warning levels. These are low, medium and high level warnings. A low level warning is a warning that is not very threatening and probably a false alarm. If a medium level threat warning is produced then the user should be careful and probably consider taking a different route to their destination. High level warning means the user might get injured if he/she keeps going in the same direction. These warnings will be provided to the user through voice output with proper guidance.</p>
 
+<h2>2.3 User Classes and Characteristics</h2>
+<p>There is only one actor in our system: Visually impaired user.</p>
+<h3>2.3.1 Visually Impaired User</h3>
+<p>Visually impaired users will not have to login or register to use our application. Only requirement from the user is to download the application and start using it. Tasks are given below:
+</br>
+* Open the application
+* Point the camera
+* Give voice inputs to the machine
+
+</p>
+
 
