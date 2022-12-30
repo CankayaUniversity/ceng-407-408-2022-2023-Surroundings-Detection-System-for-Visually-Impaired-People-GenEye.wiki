@@ -67,16 +67,16 @@ We used Chaquopy on Android Studio to enable the Python libraries for YOLO and A
 </p>
 
 ### 2.1.3. Data Flow Diagram
-//Data Flow Diagram//
+<img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/Data_Flow.jpg>
 
 ### 2.1.4. Activity Diagram
-//Activity Diagram//
+<img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/Activity_Diagram.png>
 
 ### 2.1.5. Class Diagram
-//Class Diagram//
+<img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/Class_Diagram.png>
 
 ### 2.1.6. Sequence Diagram
-//Sequence Diagram//
+<img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/Sequence_Diagram.png>
 
 ## 2.2. User Interface Design
 ### 2.2.1 Home Page
