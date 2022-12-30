@@ -21,7 +21,82 @@ In order to make this project successful, software should be tested and tuned if
 
 ## 1.3.Glossary
 
-//Glossary Table//
+<table style="border: 1px solid black; border-collapse: collapse; width: 550px;">
+        <tr>
+            <th style="border: 1px solid black; border-collapse: collapse; padding: 10px;">Term</th>
+            <th style="border: 1px solid black; border-collapse: collapse; padding: 10px;">Definition</th>
+        </tr>
+        <tr>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">Actor</td>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">
+                An Actor can be an user or another software system that interacts with the main system
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">User</td>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">
+                Users are visually impaired people who seeks help and uses this application
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">Java</td>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">
+                Java is an Object Oriented Programming Language and computing platform first released by Sun Microsystems in 1995.
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">Python</td>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">
+                Python is an interpreted, object-oriented, high-level programming language.
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">Software Requirement Specification (SRS)</td>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">
+                A document that describes what the software will do and how it will be expected to perform.
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">Android</td>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">
+                Android is a mobile operating system based on a modified version of the Linux 
+                kernel and other open-source software, designed primarily for touchscreen mobile devices such as smartphones and tablets.
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">Android Studio</td>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">
+                Android Studio provides a unified environment where 
+                you can build apps for Android phones, tablets, Android Wear, Android TV, and Android Auto.
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">Object Detection</td>
+            <td>
+                Object detection is a computer vision technique for locating instances of objects in images or videos.
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">Computer Vision</td>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">
+                Computer Vision is a subfield of Artificial Intelligence that 
+                makes systems see and identify objects using digital images, videos and other visual inputs.
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">Machine Learning</td>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">
+                Machine Learning is a branch of Computer Science and Artificial 
+                Intelligence which tries to imitate human learning using algorithms.
+            </td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">Chaquopy</td>
+            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">
+                Chaquopy makes it possible to include and run Python scripts inside of a mobile application.
+            </td>
+        </tr>
+    </table>
 
 ## 1.4. Overview of This Document
 
