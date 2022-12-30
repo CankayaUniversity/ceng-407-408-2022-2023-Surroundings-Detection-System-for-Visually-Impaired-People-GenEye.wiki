@@ -85,7 +85,7 @@ The home page will be visible to all users who have the application in their mob
 phone. As the users are considered to be visually challenged this page also contains voice warnings to ease the user’s experience. If the user selects the “Obstacle Detection” mode then the voice warning will inform the user of the choice that’s been made.
 </p>
 
-//Phone Image 1//
+<img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/home_page.jpeg>
 
 ### 2.2.2 Vision Page
 <p>
