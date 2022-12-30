@@ -91,8 +91,10 @@ phone. As the users are considered to be visually challenged this page also cont
 <p>
 In vision pages every mode will display the environment of the user that is being captured. Also when the object that is being searched for is found or there is an obstacle in the frame a voice warning will be given to the user to inform them about the situation.
 </p>
+<h4>Object Detection UI</h4>
 <img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/object_detection_sdd.jpeg>
-</br>
+</br> </br>
+<h4>Obstacle Detection UI</h4>
 <img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/obstacle_detect_sdd.jpeg>
 
 # 3. Requirement Matrix
