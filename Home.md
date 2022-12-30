@@ -12,3 +12,4 @@
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/wiki/Literature%20Review/)
 * [Software Requirement Spesification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/wiki/Software-Requirement-Specification)
 * [Project Webpage](https://efesefe.github.io/GenEye-web-page/index.html)
+* [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/wiki/Software-Design-Description)
