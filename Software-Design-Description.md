@@ -94,7 +94,7 @@ In vision pages every mode will display the environment of the user that is bein
 <b><h4>Object Detection UI</h4></b>
 <img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/object_detection_sdd.jpeg>
 </br> </br>
-<b><h4>Obstacle Detection UI</h4></b
+<b><h4>Obstacle Detection UI</h4></b>
 <img src = https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/image-assets/obstacle_detect_sdd.jpeg>
 
 # 3. Requirement Matrix
