@@ -124,6 +124,8 @@ To overcome this problem we may build a server for the calculation and predictio
 <p>User's device and device's camera quality will cause different results on different devices. Preprocessing of images might not be an answer to this problem.</p>
 
 <h1>7. Conclusion</h1>
+<p> Visually impaired people face many problems in their lives’ every day. We can observe different kind of solutions for some of their problems as we mentioned in part 5. In our time, we can see new technologies for helping people, these technologies such as: image process, machine learning and deep learning, etc. We can use these technologies to improve visually impaired people life standards and ease their daily struggles, with image process and machine learning technologies we can teach computer to how a human can see and with deep learning computer can understand what it sees. Therefore, GenEye can process all of these new data to return helpful information for users. <p/>
+
 <h2>References</h2>
 <p> [<a id="1">1</a>] Hendry, Rung-Ching Chen, Automatic License Plate Recognition via sliding-window darknet-YOLO deep learning, Image and Vision Computing, Volume 87, 2019, Pages 47-56, ISSN 0262-8856, https://doi.org/10.1016/j.imavis.2019.04.007.</p>
 <p>[<a id="2">2</a>] G. A. R. Sanchez, “A Computer Vision-Based Banknote Recognition System for the Blind with an Accuracy of 98% on Smartphone Videos,” Journal of the Korea Society of Computer and Information, vol. 24, no. 6, pp. 67–72, Jun. 2019.</p>
