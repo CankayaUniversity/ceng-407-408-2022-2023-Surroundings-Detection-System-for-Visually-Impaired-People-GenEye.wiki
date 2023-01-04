@@ -7,7 +7,7 @@ Gen-Eye is a mobile application that will be used by visually impaired people to
 <p>This document is Software Requirement Specification report, which is intended for domain experts, software/computer engineers, developers, testers, and project managers. There is another document which we prepared beforehand, Literature View, which is also helpful to understand the concepts, algorithms, techniques covering our project. It also provides an extensive glance about the project. Other than this, this document will provide information about what the software will do and how it will be expected to perform. And It also gives insight into what sort of functionalities the product needs to address for all the stakeholders. </p>
 
 <h3><b>1.3. Scope of the Project</b></h3>
-<p> In our daily life, Vision is important for us to comprehend the environment. In addition to this, humans’ vision has 87% ratio of understanding the perception [1]. Unfortunately, visually impaired people have  major obstacles in their ways. They encounter different kinds of setbacks too. There are some solutions for their problems but those are usually inefficient or insufficient for visually impaired people. 
+<p> In our daily life, Vision is important for us to comprehend the environment. In addition to this, humans’ vision has 87% ratio of understanding the perception [<a href="#1">1</a>]. Unfortunately, visually impaired people have  major obstacles in their ways. They encounter different kinds of setbacks too. There are some solutions for their problems but those are usually inefficient or insufficient for visually impaired people. 
 	
 The reason behind GenEye is  to create a better solution for visually impared to use in their smartphones which can be easily accessible and simple to use. Furthermore, GenEye will have Machine Learning algorithms to improve itself and understand the surroundings. GenEye will have a server system easily accessible for image processing systems and data banks. 
 	
@@ -225,7 +225,7 @@ Listing and briefly explaining dependencies and assumptions of our system.
 <p>Our application and system will be in English. It should be easy to use for the visually impared. Whenever the user touches modes, the program must say what mode is being touched at that moment via text to speech. The buttons should be in different colors since, not every visually impared people are fully disabled. Due to this fact, it shall be a convenience if the buttons are in different vibrant colors.</p>
 
 <h3>3.1.2 Software Interfaces</h3>
-<p>The program will be developed to enhance the visually impaired people's daily lives. So we used Android Studio [3] with the Chaquopy Python SDK plugin [2] to get access to Python libraries. With the help of YOLO [4] the required objects will be identified and brought to voice by a Text to Speech tool. There will be text-to-speech to inform our users and speech-to-text to get our users required objects. For speech-to-text we are planning to use Automatic Speech Recognition(ASR) to process the voice. In ASR, an audio fire or speech spoken to a microphone is processed and converted to text.</p>
+<p>The program will be developed to enhance the visually impaired people's daily lives. So we used Android Studio [<a href="#3">3</a>] with the Chaquopy Python SDK plugin [<a href="#2">2</a>] to get access to Python libraries. With the help of YOLO [<a href="#4">4</a>] the required objects will be identified and brought to voice by a Text to Speech tool. There will be text-to-speech to inform our users and speech-to-text to get our users required objects. For speech-to-text we are planning to use Automatic Speech Recognition(ASR) to process the voice. In ASR, an audio fire or speech spoken to a microphone is processed and converted to text.</p>
 
 <h2>3.2. Detailed Description of Functional Requirements</h2>
 <h3>3.2.1 Use Cases</h3>
@@ -358,15 +358,15 @@ Listing and briefly explaining dependencies and assumptions of our system.
 
 
 <h1> 4. References</h1>
-[1] Hutmacher F. Why Is There So Much More Research on Vision Than on Any Other Sensory Modality? Front Psychol. 2019 Oct 4;10:2246. doi: 10.3389/fpsyg.2019.02246. PMID: 31636589; PMCID: PMC6787282.
+[<a id = "1">1</a>] Hutmacher F. Why Is There So Much More Research on Vision Than on Any Other Sensory Modality? Front Psychol. 2019 Oct 4;10:2246. doi: 10.3389/fpsyg.2019.02246. PMID: 31636589; PMCID: PMC6787282.
 <br><br>
-[2] Chaquopy Python SDK for Android. [Online]. Available : 
+[<a id = "2">2</a>] Chaquopy Python SDK for Android. [Online]. Available : 
 <a href="https://chaquo.com/chaquopy/"> https://chaquo.com/chaquopy </a>
 <br><br>
-[3] Meet Android Studio. [Online]. Available :
+[<a id = "3">3</a>] Meet Android Studio. [Online]. Available :
 <a href=" https://developer.android.com/studio/intro">https://developer.android.com/studio/intro</a>
 <br><br>
-[4] YOLO : Real-Time Object Detection. [Online]. Available : 
+[<a id = "4">4</a>] YOLO : Real-Time Object Detection. [Online]. Available : 
 <a href="https://pjreddie.com/darknet/yolo/"> https://pjreddie.com/darknet/yolo/ </a>
 
 
