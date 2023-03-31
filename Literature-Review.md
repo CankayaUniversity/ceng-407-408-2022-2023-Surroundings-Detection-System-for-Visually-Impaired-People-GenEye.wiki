@@ -38,7 +38,10 @@ In our daily lives visually impaired people are facing bunch of difficulties whi
 
 <li><h2>2.1.5 TensorFlow</h2>
       <p>TensorFlow [<a href = "#16">16</a>] is a free and open source software library for deep machine learning. It can be used for a number of tasks, but with a special focus on the training and the maintenance of deep neural networks. TensorFlow is a symbolic math library based in Phyton and the data acquisition and differentiable programming.</p>
-     </li>
+</li>
+<li><h2>2.1.5 TensorFlow Lite</h2>
+      <p>TensorFlow lite is a minimal version of TensorFlow which is used to train machine learning models for low spec devices. Because of its low system requirements it can be used in mobile devices.</p>
+</li>
 </ul>
 <h1>3. Computer Vision</h1>
 <p>Computer vision is the field of computer science where the aim is to imitate human visual system for computers. We use deep learning algorithms to teach the computer about the objects of interest so that it will be able to recognize these objects in different environments. Using this teaching we can use a computer vision application to help visually impaired people [<a href="#10">10</a>].</p>
