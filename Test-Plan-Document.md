@@ -1,5 +1,5 @@
-# 1. Introduction
-## 1.1 Version Control
+<h1> 1. Introduction </h3>
+<h2> 1.1 Version Control <h2>
 <table>
     <tr>
         <td>Version No</td>
@@ -12,23 +12,23 @@
         <td>April 01, 2023</td>
     </tr>
 </table>
-## 1.2 Overview
-## 1.3 Scope
-## 1.4 Terminology
-# 2. Features to be Tested
-## 2.1 Application's UI Interactions
-## 2.2 Object Detection
-## 2.3 Obstacle Detection
-## 2.4 Correct Labelling
-## 2.5 Voice Input/Output
-## 2.6 Performance Tests
-### 2.6.1 Latency
-### 2.6.2 Ram Usage
-## 2.7 Machine Learning Accuracy
-## 2.8 Android Version Test
-# 3. Features not to be tested
-# 4. Item Pass/Fail Criteria
-# 5. Detailed Test Cases
-# 6. Test Design Specifications
-# 7. References
-# 8. Test Results 
+<h2> 1.2 Overview </h2>
+<h2> 1.3 Scope </h2>
+<h2> 1.4 Terminology </h2>
+<h1> 2. Features to be Tested</h1>
+<h2> 2.1 Application's UI Interactions </h2>
+<h2> 2.2 Object Detection </h2>
+<h2> 2.3 Obstacle Detection </h2>
+<h2> 2.4 Correct Labelling </h2>
+<h2> 2.5 Voice Input/Output </h2>
+<h2> 2.6 Performance Tests </h2>
+<h3> 2.6.1 Latency </h3>
+<h3> 2.6.2 Ram Usage </h3>
+<h2> 2.7 Machine Learning Accuracy </h2>
+<h2> 2.8 Android Version Test </h2>
+<h1> 3. Features not to be tested </h1>
+<h1> 4. Item Pass/Fail Criteria </h1>
+<h1> 5. Detailed Test Cases </h1>
+<h1> 6. Test Design Specifications </h1>
+<h1> 7. References </h1>
+<h1> 8. Test Results </h1>
