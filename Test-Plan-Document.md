@@ -15,6 +15,24 @@
 <h2> 1.2 Overview </h2>
 <h2> 1.3 Scope </h2>
 <h2> 1.4 Terminology </h2>
+<table>
+    <th>
+        <td> Acronym </td>
+        <td> Definition </td>
+    </th>
+    <tr>
+        <td> SRS </td>
+        <td> Software Requirement Specifications </td>
+    </tr>
+    <tr>
+        <td> SDD </td>
+        <td> Software Design Document </td>
+    </tr>
+    <tr>
+        <td> GUI </td>
+        <td> Graphical User Interface </td>
+    </tr>
+</table>
 <h1> 2. Features to be Tested</h1>
 <p> In this section we will provide a brief explanation of test cases for the characteristic features of our project. For each of these test cases we will provide a test design specification given at the end of this document. </p>
 <h2> 2.1 Application's UI Interactions </h2>
