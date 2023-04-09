@@ -16,7 +16,7 @@
 <h2> 1.3 Scope </h2>
 <h2> 1.4 Terminology </h2>
 <h1> 2. Features to be Tested</h1>
-<p> In this section we will provide a brief explanation of test cases for the characteristic features of our project. </p>
+<p> In this section we will provide a brief explanation of test cases for the characteristic features of our project. For each of these test cases we will provide a test design specification given at the end of this document. </p>
 <h2> 2.1 Application's UI Interactions </h2>
 <h2> 2.2 Object Detection </h2>
 <h2> 2.3 Obstacle Detection </h2>
