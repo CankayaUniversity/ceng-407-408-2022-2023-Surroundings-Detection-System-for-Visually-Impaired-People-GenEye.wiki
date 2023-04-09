@@ -2,9 +2,9 @@
 <h2> 1.1 Version Control <h2>
 <table>
     <tr>
-        <td>Version No</td>
-        <td>Description of Changes</td>
-        <td>Date</td>
+        <th>Version No</td>
+        <th>Description of Changes</td>
+        <th>Date</td>
     </tr>
     <tr>
         <td>1.0</td>
