@@ -1,5 +1,6 @@
 <h1> 1. Introduction </h3>
 <h2> 1.1 Version Control <h2>
+<center>
 <table>
     <tr>
         <th>Version No</td>
@@ -12,6 +13,7 @@
         <td>April 09, 2023</td>
     </tr>
 </table>
+</center>
 <h2> 1.2 Overview </h2>
 <h2> 1.3 Scope </h2>
 <h2> 1.4 Terminology </h2>
