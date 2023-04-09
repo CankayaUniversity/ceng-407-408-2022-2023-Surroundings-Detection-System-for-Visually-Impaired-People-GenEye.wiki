@@ -9,13 +9,14 @@
     <tr>
         <td>1.0</td>
         <td>First version</td>
-        <td>April 01, 2023</td>
+        <td>April 09, 2023</td>
     </tr>
 </table>
 <h2> 1.2 Overview </h2>
 <h2> 1.3 Scope </h2>
 <h2> 1.4 Terminology </h2>
 <h1> 2. Features to be Tested</h1>
+<p> In this section we will provide a brief explanation of test cases for the characteristic features of our project. </p>
 <h2> 2.1 Application's UI Interactions </h2>
 <h2> 2.2 Object Detection </h2>
 <h2> 2.3 Obstacle Detection </h2>
