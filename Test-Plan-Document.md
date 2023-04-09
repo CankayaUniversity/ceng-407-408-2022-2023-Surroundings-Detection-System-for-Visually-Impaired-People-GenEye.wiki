@@ -16,10 +16,10 @@
 <h2> 1.3 Scope </h2>
 <h2> 1.4 Terminology </h2>
 <table>
-    <th>
-        <td> Acronym </td>
-        <td> Definition </td>
-    </th>
+    <tr>
+        <th> Acronym </td>
+        <th> Definition </td>
+    </tr>
     <tr>
         <td> SRS </td>
         <td> Software Requirement Specifications </td>
