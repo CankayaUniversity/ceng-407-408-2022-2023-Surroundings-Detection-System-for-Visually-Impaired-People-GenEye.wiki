@@ -1,5 +1,17 @@
 # 1. Introduction
 ## 1.1 Version Control
+<table>
+    <tr>
+        <td>Version No</td>
+        <td>Description of Changes</td>
+        <td>Date</td>
+    </tr>
+    <tr>
+        <td>1.0</td>
+        <td>First version</td>
+        <td>April 01, 2023</td>
+    </tr>
+</table>
 ## 1.2 Overview
 ## 1.3 Scope
 ## 1.4 Terminology
