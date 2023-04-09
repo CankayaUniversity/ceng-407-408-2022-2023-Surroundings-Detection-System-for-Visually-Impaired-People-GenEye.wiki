@@ -19,9 +19,11 @@
 <p> In this section we will provide a brief explanation of test cases for the characteristic features of our project. For each of these test cases we will provide a test design specification given at the end of this document. </p>
 <h2> 2.1 Application's UI Interactions </h2>
 <h2> 2.2 Object Detection </h2>
+<p> GenEye uses users’ phone camera to receive real time visual information about the environment and checks whether there is an object of interest in the frame. </p>
 <h2> 2.3 Obstacle Detection </h2>
-<h2> 2.4 Correct Labelling </h2>
+<h2> 2.4 Correct Labeling </h2>
 <h2> 2.5 Voice Input/Output </h2>
+<p> If there is an object of interest in the frame GenEye produces a voice alert to notify the user about the presence of the object. When user is selecting an object to be found in the object detection mode, user should be able to provide voice input to select the object of interest. </p>
 <h2> 2.6 Performance Tests </h2>
 <h3> 2.6.1 Latency </h3>
 <h3> 2.6.2 Ram Usage </h3>
