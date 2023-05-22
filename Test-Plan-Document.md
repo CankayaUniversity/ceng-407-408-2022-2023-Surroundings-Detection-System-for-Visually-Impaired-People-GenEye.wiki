@@ -1,4 +1,5 @@
 <h1> 1. Introduction </h3>
+
 <h2> 1.1 Version Control <h2>
 <table>
     <tr>
@@ -11,9 +12,29 @@
         <td>First version</td>
         <td>April 09, 2023</td>
     </tr>
+    <tr>
+        <td>2.0</td>
+        <td>Second version</td>
+        <td>April 15, 2023</td>
+    </tr>
+    <tr>
+        <td>3.0</td>
+        <td>First release</td>
+        <td>May 17, 2023</td>
+    </tr>
 </table>
+
 <h2> 1.2 Overview </h2>
+<p>
+GenEye is a Deep Learning based, real time image processing smartphone application that helps Visually Impaired Users to find some objects and warn Users about obstacles on their way. The use cases of the project had been stated on SRS document. The characteristics of the GenEye will be tested on the system in various settings.
+</p>
+
 <h2> 1.3 Scope </h2>
+<p>
+In this document, we included the test plan of the use cases, test cases according to the test plan, and test
+design specifications. Project's features will be tested in different settings and environments.
+</p>
+
 <h2> 1.4 Terminology </h2>
 <table>
     <tr>
@@ -32,16 +53,36 @@
         <td> GUI </td>
         <td> Graphical User Interface </td>
     </tr>
+    <tr>
+        <td> Machine Learning</td>
+        <td> Machine Learning is a branch of Computer Science and Artificial Intelligence which tries to imitate human learning using algorithms. </td>
+    </tr>    
 </table>
+
 <h1> 2. Features to be Tested</h1>
-<p> In this section we will provide a brief explanation of test cases for the characteristic features of our project. For each of these test cases we will provide a test design specification given at the end of this document. </p>
+<p> 
+In this section we will provide a brief explanation of test cases for the characteristic features of our project. For each of these test cases we will provide a test design specification given at the end of this document. 
+</p>
+
 <h2> 2.1 Application's UI Interactions </h2>
+<p>
+GenEye's UI have 2 different types of interactions. First, choosing the intended mode on touching the system. Secondly, telling the intended objects name to the voice input screen of the application.
+</p>
+
 <h2> 2.2 Object Detection </h2>
-<p> GenEye uses users’ phone camera to receive real time visual information about the environment and checks whether there is an object of interest in the frame. </p>
+<p> 
+GenEye uses Users’ phone camera to receive real time visual information about the environment and checks whether there is an object of interest 
+in the frame. 
+</p>
+
 <h2> 2.3 Obstacle Detection </h2>
 <h2> 2.4 Correct Labeling </h2>
+
 <h2> 2.5 Voice Input/Output </h2>
-<p> If there is an object of interest in the frame GenEye produces a voice alert to notify the user about the presence of the object. When user is selecting an object to be found in the object detection mode, user should be able to provide voice input to select the object of interest. </p>
+<p> 
+If there is an object of interest in the frame GenEye produces a voice alert to notify the user about the presence of the object. When user is selecting an object to be found in the object detection mode, user should be able to provide voice input to select the object of interest. 
+</p>
+
 <h2> 2.6 Performance Tests </h2>
 <h3> 2.6.1 Latency </h3>
 <h3> 2.6.2 Ram Usage </h3>
