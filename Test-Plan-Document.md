@@ -101,6 +101,8 @@ As we mentioned before, GenEye needs to use multiple parts of User's smartphone,
 <p>After our conversations with our teacher Gül, we did our tests with visually impaired people. We asked Gül teacher's suggestion to visually impaired people and they said it was not necessary. The suggestion was that while guiding them the location of the object they wanted, GenEye will also told them the obstacles on their path. But he said this feature is unnecessary since there are walking sticks. Besides, one of the unnecessary features is to calculate the distance of any object. The solution to this is simple, an estimated proximity calculation can be made according to how far below the screen any object is. Another unnecessary attribute is unusual items. Thanks to modern design and architecture, the strangest possible variation of all kinds of items has been produced, making it difficult for GenEye to recognize them. In addition, it is unnecessary to measure the estimation sensitivity of the application if there is more than one type of search on the screen or more than one of any type.
 </p>
 <h1> 4. Item Pass/Fail Criteria </h1>
+<p>In order to determine the success in our project, our application should run properly both of the modes of our applications called as Object Detection and Obstacle detection. In object detection mode, it has to detect the desired object regarding the user input. In obstacle detection mode, obstacles existing in the way of user's path has to be determined and accordingly, system should give warning. If any of the features described in Section 2 comes across to a failure, we will consider the test as failed.
+</p>
 <h1> 5. Detailed Test Cases </h1>
 <h1> 6. Test Design Specifications </h1>
 <h1> 7. References </h1>
