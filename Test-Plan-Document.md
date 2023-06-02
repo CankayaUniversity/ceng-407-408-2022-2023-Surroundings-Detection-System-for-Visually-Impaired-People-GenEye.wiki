@@ -80,7 +80,7 @@ in the frame.
 
 <h2> 2.5 Voice Input/Output </h2>
 <p> 
-If there is an object of interest in the frame GenEye produces a voice alert to notify the user about the presence of the object. When user is selecting an object to be found in the object detection mode, user should be able to provide voice input to select the object of interest. 
+At the beginning the user will say the name of the item they are looking for, If there is an object of interest in the frame GenEye produces a voice alert to notify the user about the presence of the object. And after the desired object is on the screen, it will describe the user to the desired object. When user is selecting the obstacle detection mode GenEye will inform the user about the obstacles on their paths, user should be able to provide voice input to select the mode of interest and get the outputs according to it. 
 </p>
 
 <h2> 2.6 Performance Tests </h2>
