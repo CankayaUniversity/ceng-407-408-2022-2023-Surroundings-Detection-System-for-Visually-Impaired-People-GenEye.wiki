@@ -84,8 +84,17 @@ If there is an object of interest in the frame GenEye produces a voice alert to 
 </p>
 
 <h2> 2.6 Performance Tests </h2>
+
 <h3> 2.6.1 Latency </h3>
+<p>
+In Obstacle Detection and Object detection modes GenEye's system needs time for its calculations on image process due to this systems notification of image can be vary in time interval. While we testing this latency test we also observed different events, such as; Testing with different threads, different objects, multiple objects, etc.. Our tests showed us that our latency is 0.4 seconds between frames, this latency can be observed in User's view as 0.8 to 1.1 seconds.  
+</p>
+
 <h3> 2.6.2 Ram Usage </h3>
+<p>
+As we mentioned before, GenEye needs to use multiple parts of User's smartphone, such as; camera, microphone, speakers. All these harware usage and inner system analysis in image process also affect on smartphones' RAM. In our tests we tested with multiple environments that have different hardware parts. GenEye's Ram uses different amount of RAM in different modes. In main menu, we saw 5 mb of RAM but in Obstacle Detection and Object Detection modes this results increases to 237 mb.   
+</p>
+
 <h2> 2.7 Machine Learning Accuracy </h2>
 <h2> 2.8 Android Version Test </h2>
 <h1> 3. Features not to be tested </h1>
