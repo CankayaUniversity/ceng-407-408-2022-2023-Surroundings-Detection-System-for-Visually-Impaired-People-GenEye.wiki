@@ -77,7 +77,7 @@ in the frame.
 
 <h2> 2.3 Obstacle Detection </h2>
 <h2> 2.4 Correct Labeling </h2>
-
+<p>GenEye is a project that directs users to objects or makes users avoid obstacles. Therefore, it is vital to correctly label found objects. In our application, thresholds of the found objects include a name tag. Tester should seek for objects or obstacles to see if the application is labeled correctly. We tested the labeling throughout the development step. The program should find and correctly label objects and obstacles. For the sake of object detection, if there are no data on the given input, the program should notify the user that there is no such object. For obstacle detection, the program should inform the user about what kind of obstacle is in front of them.</p>
 <h2> 2.5 Voice Input/Output </h2>
 <p> 
 At the beginning the user will say the name of the item they are looking for, If there is an object of interest in the frame GenEye produces a voice alert to notify the user about the presence of the object. And after the desired object is on the screen, it will describe the user to the desired object. When user is selecting the obstacle detection mode GenEye will inform the user about the obstacles on their paths, user should be able to provide voice input to select the mode of interest and get the outputs according to it. 
