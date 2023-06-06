@@ -69,13 +69,13 @@ In this section we will provide a brief explanation of test cases for the charac
 GenEye's UI has 2 different types of interactions. First, choosing the intended mode on touching the system. Secondly, telling the intended object's name to the voice input screen of the application.
 </p>
 
-<h2> 2.2 Object Detection </h2>
+<h2> 2.2 Object Detection (OJD) </h2>
 <p> 
-GenEye uses Users’ phone camera to receive real time visual information about the environment and checks whether there is an object of interest 
-in the frame. 
+GenEye uses Users’ phone camera to receive real time visual information about the environment and checks whether there is an object of interest in the frame. 
 </p>
 
-<h2> 2.3 Obstacle Detection </h2>
+<h2> 2.3 Obstacle Detection (OSD) </h2>
+<p>GenEye's second main feature is the obstacle detection mode. This mode uses environmental visual data which is received from user's phone camera to detect obstacles in the user's way.</p>
 <h2> 2.4 Correct Labeling </h2>
 <p>
 GenEye is a project that directs users to objects or makes users avoid obstacles. Therefore, it is vital to correctly label found objects. In our application, thresholds of the found objects include a name tag. Tester should seek for objects or obstacles to see if the application is labeled correctly. We tested the labeling throughout the development step. The program should find and correctly label objects and obstacles. For the sake of object detection, if there are no data on the given input, the program should notify the user that there is no such object. For obstacle detection, the program should inform the user about what kind of obstacle is in front of them.
