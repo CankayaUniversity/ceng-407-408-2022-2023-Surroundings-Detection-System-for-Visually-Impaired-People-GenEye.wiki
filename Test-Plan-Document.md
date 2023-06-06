@@ -69,6 +69,14 @@ In this section we will provide a brief explanation of test cases for the charac
 GenEye's UI has 2 different types of interactions. First, choosing the intended mode on touching the system. Secondly, telling the intended object's name to the voice input screen of the application.
 </p>
 
+<h3> 2.1.1 Sub features to be tested </h3>
+<h4> 2.1.1.1 Object Detection Button (UI.OJDB) </h4>
+<p>Selecting object detection will forward to the voice input page.</p>
+<h4> 2.1.1.2 Obstacle Detection Button (UI.OSDB) </h4>
+<p> Selecting obstacle detection will open camera and start providing feedback. </p>
+<h4> 2.1.1.3 Voice Input Button (UI.VIB) </h4>
+<p> Pressing voice input button on the page before object detection will start listening for user input. With this input object detection will start </p>
+
 <h2> 2.2 Object Detection </h2>
 <p> 
 GenEye uses Users’ phone camera to receive real time visual information about the environment and checks whether there is an object of interest 
