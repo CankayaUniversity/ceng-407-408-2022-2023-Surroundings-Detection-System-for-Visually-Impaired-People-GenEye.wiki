@@ -64,7 +64,7 @@ design specifications. Project's features will be tested in different settings a
 In this section we will provide a brief explanation of test cases for the characteristic features of our project. For each of these test cases we will provide a test design specification given at the end of this document. 
 </p>
 
-<h2> 2.1 Application's UI Interactions </h2>
+<h2> 2.1 Application's UI Interactions (UI)</h2>
 <p>
 GenEye's UI has 2 different types of interactions. First, choosing the intended mode on touching the system. Secondly, telling the intended object's name to the voice input screen of the application.
 </p>
@@ -180,5 +180,44 @@ After our conversations with our teacher Gül, we did our tests with visually im
 </p>
 <h1> 5. Detailed Test Cases </h1>
 <h1> 6. Test Design Specifications </h1>
+
+<h2> 2.1 Application's UI Interactions (UI)</h2>
+
+<h3> 2.1.1 Sub features to be tested </h3>
+<h4> 2.1.1.1 Object Detection Button (UI.OJDB) </h4>
+<p>Selecting object detection will forward to the voice input page.</p>
+<h4> 2.1.1.2 Obstacle Detection Button (UI.OSDB) </h4>
+<p> Selecting obstacle detection will open camera and start providing feedback. </p>
+<h4> 2.1.1.3 Voice Input Button (UI.VIB) </h4>
+<p> Pressing voice input button on the page before object detection will start listening for user input. With this input object detection will start </p>
+
+<h3> 2.1.2 Test Cases </h3>
+<table>
+    <tr>
+        <th>TC ID</th>
+        <th>Requirements</th>
+        <th>Priority</th>
+        <th>Scenario Description</th>
+    </tr>
+    <tr>
+        <td>UI.OJDB</td>
+        <td>-</td>
+        <td>H</td>
+        <td>After starting the application or landing on the main page user presses the object detection button.</td>
+    </tr>
+    <tr>
+        <td>UI.OSDB</td>
+        <td>-</td>
+        <td>H</td>
+        <td>After starting the application or landing on the main page user presses the obstacle detection button.</td>
+    </tr>
+    <tr>
+        <td>UI.VIB</td>
+        <td>-</td>
+        <td>H</td>
+        <td>After pressing object detection mode button user presses on voice input button on the page that is opened.</td>
+    </tr>
+</table>
+
 <h1> 7. References </h1>
 <h1> 8. Test Results </h1>
