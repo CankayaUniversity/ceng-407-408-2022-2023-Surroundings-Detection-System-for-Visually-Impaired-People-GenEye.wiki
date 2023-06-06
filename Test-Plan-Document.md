@@ -182,5 +182,36 @@ After our conversations with our teacher Gül, we did our tests with visually im
         <td>User selected object detection mode, provided object input in the voice input page and object detection mode started for this object only.</td>
     </tr>
 </table>
+
+<h2> 2.2 Obstacle Detection (OSD) </h2>
+<h3> 2.2.1 Sub features to be tested </h3>
+<h4> 2.2.1.1 Detection Accuracy (OSD.DA) </h4>
+<p>Obstacles in the user's way should be detected accurately.</p>
+<h4> 2.2.1.2 Detection Output (OSD.DO) </h4>
+<p>When an obstacle is found, a voice output should be provided to the user informing about the presence of an obstacle in the way.</p>
+
+<h3> 2.2.2 Test Cases </h3>
+<table>
+    <tr>
+        <th>TC ID</th>
+        <th>Requirements</th>
+        <th>Priority</th>
+        <th>Scenario Description</th>
+    </tr>
+    <tr>
+        <td>OSD.DA</td>
+        <td>-</td>
+        <td>H</td>
+        <td>User starts obstacle detection mode and starts using phone camera to get environmental information.</td>
+    </tr>
+    <tr>
+        <td>OJD.DO</td>
+        <td>-</td>
+        <td>H</td>
+        <td>Obstacle detection mode is started and an obstacle is found by the obstacle detector model.</td>
+    </tr>
+
+</table>
+
 <h1> 7. References </h1>
 <h1> 8. Test Results </h1>
