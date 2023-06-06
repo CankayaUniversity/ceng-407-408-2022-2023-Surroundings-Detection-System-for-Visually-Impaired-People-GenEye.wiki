@@ -75,8 +75,6 @@ GenEye uses Users’ phone camera to receive real time visual information about 
 in the frame. 
 </p>
 
-
-
 <h2> 2.3 Obstacle Detection </h2>
 <h2> 2.4 Correct Labeling </h2>
 <p>
@@ -148,6 +146,7 @@ After our conversations with our teacher Gül, we did our tests with visually im
         <td>After pressing object detection mode button user presses on voice input button on the page that is opened.</td>
     </tr>
 </table>
+<h2> 2.2 Object Detection </h2>
 <h3> 2.2.1 Sub features to be tested </h3>
 <h4> 2.2.1.1 Detection Accuracy (OJD.DA) </h4>
 <p>Objects of interest should be detected accurately.</p>
