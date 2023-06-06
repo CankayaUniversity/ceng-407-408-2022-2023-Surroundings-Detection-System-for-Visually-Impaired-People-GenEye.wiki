@@ -111,6 +111,42 @@ GenEye uses Users’ phone camera to receive real time visual information about 
 in the frame. 
 </p>
 
+<h3> 2.2.1 Sub features to be tested </h3>
+<h4> 2.2.1.1 Detection Accuracy (OJD.DA) </h4>
+<p>Objects of interest should be detected accurately.</p>
+<h4> 2.2.1.2 Detection Output (OJD.DO) </h4>
+<p>When the object of interest is found, a voice output describing its position should be provided.</p>
+<h4> 2.2.1.3 Detect Object of Interest (OJD.DOI) </h4>
+<p>Object detection should be done for only the object name provided in the previous voice input screen.</p>
+
+<h3> 2.2.2 Test Cases </h3>
+<table>
+    <tr>
+        <th>TC ID</th>
+        <th>Requirements</th>
+        <th>Priority</th>
+        <th>Scenario Description</th>
+    </tr>
+    <tr>
+        <td>OJD.DA</td>
+        <td>-</td>
+        <td>H</td>
+        <td>When object detection mode starts it should make detections accurately.</td>
+    </tr>
+    <tr>
+        <td>OJD.DO</td>
+        <td>-</td>
+        <td>H</td>
+        <td>Object detection mode is started after providing object name in the input page and object is found.</td>
+    </tr>
+    <tr>
+        <td>OJD.DOI</td>
+        <td>-</td>
+        <td>H</td>
+        <td>User selected object detection mode, provided object input in the voice input page and object detection mode started for this object only.</td>
+    </tr>
+</table>
+
 <h2> 2.3 Obstacle Detection </h2>
 <h2> 2.4 Correct Labeling </h2>
 <p>
