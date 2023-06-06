@@ -76,7 +76,7 @@ GenEye uses Users’ phone camera to receive real time visual information about 
 
 <h2> 2.3 Obstacle Detection (OSD) </h2>
 <p>GenEye's second main feature is the obstacle detection mode. This mode uses environmental visual data which is received from user's phone camera to detect obstacles in the user's way.</p>
-<h2> 2.4 Correct Labeling </h2>
+<h2> 2.4 Correct Labeling (CL) </h2>
 <p>
 GenEye is a project that directs users to objects or makes users avoid obstacles. Therefore, it is vital to correctly label found objects. In our application, thresholds of the found objects include a name tag. Tester should seek for objects or obstacles to see if the application is labeled correctly. We tested the labeling throughout the development step. The program should find and correctly label objects and obstacles. For the sake of object detection, if there are no data on the given input, the program should notify the user that there is no such object. For obstacle detection, the program should inform the user about what kind of obstacle is in front of them.
 </p>
@@ -146,7 +146,7 @@ After our conversations with our teacher Gül, we did our tests with visually im
         <td>After pressing object detection mode button user presses on voice input button on the page that is opened.</td>
     </tr>
 </table>
-<h2> 2.2 Object Detection </h2>
+<h2> 2.2 Object Detection (OJD)</h2>
 <h3> 2.2.1 Sub features to be tested </h3>
 <h4> 2.2.1.1 Detection Accuracy (OJD.DA) </h4>
 <p>Objects of interest should be detected accurately.</p>
@@ -183,14 +183,14 @@ After our conversations with our teacher Gül, we did our tests with visually im
     </tr>
 </table>
 
-<h2> 2.2 Obstacle Detection (OSD) </h2>
-<h3> 2.2.1 Sub features to be tested </h3>
-<h4> 2.2.1.1 Detection Accuracy (OSD.DA) </h4>
+<h2> 2.3 Obstacle Detection (OSD) </h2>
+<h3> 2.3.1 Sub features to be tested </h3>
+<h4> 2.3.1.1 Detection Accuracy (OSD.DA) </h4>
 <p>Obstacles in the user's way should be detected accurately.</p>
-<h4> 2.2.1.2 Detection Output (OSD.DO) </h4>
+<h4> 2.3.1.2 Detection Output (OSD.DO) </h4>
 <p>When an obstacle is found, a voice output should be provided to the user informing about the presence of an obstacle in the way.</p>
 
-<h3> 2.2.2 Test Cases </h3>
+<h3> 2.3.2 Test Cases </h3>
 <table>
     <tr>
         <th>TC ID</th>
@@ -210,7 +210,44 @@ After our conversations with our teacher Gül, we did our tests with visually im
         <td>H</td>
         <td>Obstacle detection mode is started and an obstacle is found by the obstacle detector model.</td>
     </tr>
+</table>
 
+<h2> 2.4 Correct Labeling (CL) </h2>
+
+<h3> 2.4.1 Sub features to be tested </h3>
+<h4> 2.4.1.1 Bounding Box Objects (CL.BBOJ) </h4>
+<p> When the object requested by the user is found in the frame it should be correctly framed with bounding boxes. </p>
+<h4> 2.4.1.2 Bounding Box Obstacles (CL.OS) </h4>
+<p> When an obstacle is detected in the frame it should be framed correctly.</p>
+<h4> 2.4.1.3 Name of the Found Objects (CL.NFOJ) </h4>
+<p> There may be multiple objects present in the frame, only the object of interest should be framed. </p>
+
+<h3> 2.4.2 Test Cases </h3>
+<table>
+    <tr>
+        <th>TC ID</th>
+        <th>Requirements</th>
+        <th>Priority</th>
+        <th>Scenario Description</th>
+    </tr>
+    <tr>
+        <td>CL.BBOJ</td>
+        <td>-</td>
+        <td>H</td>
+        <td>User selected object detection mode from main page then inputted an object name in the voice input page.</td>
+    </tr>
+    <tr>
+        <td>CL.OS</td>
+        <td>-</td>
+        <td>H</td>
+        <td>Obstacle detection mode is started after landing on the main page of the application.</td>
+    </tr>
+    <tr>
+        <td>CL.NFOJ</td>
+        <td>-</td>
+        <td>H</td>
+        <td> User selected object detection mode from main page then inputted an object name in the voice input page and the object is found in the frame with one or more other objects.</td>
+    </tr>
 </table>
 
 <h1> 7. References </h1>
