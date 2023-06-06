@@ -86,6 +86,12 @@ GenEye's UI has 2 different types of interactions. First, choosing the intended 
         <th>Scenario Description</th>
     </tr>
     <tr>
+        <td>UI.OJDB</td>
+        <td>-</td>
+        <td>H</td>
+        <td>After starting the application or landing on the main page user presses the object detection button.</td>
+    </tr>
+    <tr>
         <td>UI.OSDB</td>
         <td>-</td>
         <td>H</td>
