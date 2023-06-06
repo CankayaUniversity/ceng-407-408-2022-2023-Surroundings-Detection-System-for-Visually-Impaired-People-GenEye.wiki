@@ -1,13 +1,20 @@
 # 1. Introduction
 
-Gen-Eye is a mobile application that will be used by visually impaired people to help with daily activities. Our app will be able to detect obstacles using various algorithms and device resources in the user's way and warn the user with voice guidance. Device resources include speakers, microphone and camera. Through these resources the user will be able to communicate with the application and the application will be able to warn the user about the environment. Algorithms include YOLO, SURF, CNN and RNN; these algorithms can be used for training object detection models. After training these models we  can use these models in our application to detect daily objects through the user's phone camera. This application can be a helpful tool for visually impaired people because it is easy to access to people with a phone with a camera. Main reason this application is required is that people with any kind of visual impairment has dependency on other people for some daily activities and for their safety. Our application will decrease the need for other people to do these activities and increase their safety during daily activities like walking.
+Gen-Eye is a mobile application that will be used by visually impaired people to help with daily activities. Our app will be able to detect obstacles using various algorithms and device resources in the user's way and warn the user with voice guidance. Device resources include speakers, microphone and camera. Through these resources the user will be able to communicate with the application and the application will be able to warn the user about the environment. Algorithms include YOLO, SURF, CNN and RNN; these algorithms can be used for training object detection models. After training these models we can use these models in our application to detect daily objects through the user's phone camera. This application can be a helpful tool for visually impaired people because it is easy to access to people with a phone with a camera. Main reason this application is required is that people with any kind of visual impairment has dependency on other people for some daily activities and for their safety. Our application will decrease the need for other people to do these activities and increase their safety during daily activities like walking.
+
 <h3><b>1.1. Purpose of This Document</b></h3>
-<p>In this project, our goal is to develop a system that helps the visually impaired people during their daily life. This mobile app will enhance their way of being aware of their surroundings. If we need to go into the details of its features, It detects the required stuff that the user wants to find, it will inform the user about their surroundings and grant them a more safe and secure life. With these planned features GenEye will provide an easy life to the visually impaired people. While doing the project, we design to provide diverse software requirements such as Machine Learning, Computer Vision, YOLO Algorithm, SURF,(to be added). For the continuation of the project, we  are planning to test its Computer Vision with YOLO to recognize the required objects. If the object is recognized, GenEye will inform the user by voice. In short, GenEye will enhance the life of visually impaired people and this SRS document contains the project and software requirements for GenEye.</p>
+<p>
+In this project, our goal is to develop a system that helps the visually impaired people during their daily life. This mobile app will enhance their way of being aware of their surroundings. If we need to go into the details of its features, it detects the required stuff that the user wants to find, it will inform the user about their surroundings and grant them a safer and secure life. With these planned features GenEye will provide an easy life to the visually impaired people. While doing the project, we design to provide diverse software requirements such as Machine Learning, Computer Vision, YOLO Algorithm, SURF,(to be added). For the continuation of the project, we are planning to test its Computer Vision with YOLO to recognise the required objects. If the object is recognised, GenEye will inform the user by voice. In short, GenEye will enhance the life of visually impaired people and this SRS document contains the project and software requirements for GenEye.
+</p>
+
 <h3><b>1.2. Intended Audience and Reading Suggestions</b></h3>
-<p>This document is Software Requirement Specification report, which is intended for domain experts, software/computer engineers, developers, testers, and project managers. There is another document which we prepared beforehand, Literature View, which is also helpful to understand the concepts, algorithms, techniques covering our project. It also provides an extensive glance about the project. Other than this, this document will provide information about what the software will do and how it will be expected to perform. And It also gives insight into what sort of functionalities the product needs to address for all the stakeholders. </p>
+<p>
+This document is Software Requirement Specification report, which is intended for domain experts, software/computer engineers, developers, testers, and project managers. There is another document which we prepared beforehand, Literature View, which is also helpful to understand the concepts, algorithms, techniques covering our project. It also provides an extensive glance about the project. Other than this, this document will provide information about what the software will do and how it will be expected to perform. And it also gives insight into what sort of functionalities the product needs to address for all the stakeholders. 
+</p>
 
 <h3><b>1.3. Scope of the Project</b></h3>
-<p> In our daily life, Vision is important for us to comprehend the environment. In addition to this, humans’ vision has 87% ratio of understanding the perception [<a href="#1">1</a>]. Unfortunately, visually impaired people have  major obstacles in their ways. They encounter different kinds of setbacks too. There are some solutions for their problems but those are usually inefficient or insufficient for visually impaired people. 
+<p> 
+In our daily life, Vision is important for us to comprehend the environment. In addition to this, humans’ vision has 87% ratio of understanding the perception [<a href="#1">1</a>]. Unfortunately, visually impaired people have  major obstacles in their ways. They encounter different kinds of setbacks too. There are some solutions for their problems but those are usually inefficient or insufficient for visually impaired people. 
 	
 The reason behind GenEye is  to create a better solution for visually impared to use in their smartphones which can be easily accessible and simple to use. Furthermore, GenEye will have Machine Learning algorithms to improve itself and understand the surroundings. GenEye will have a server system easily accessible for image processing systems and data banks. 
 	
@@ -109,28 +116,27 @@ Our system will include:
         <td>
             Machine Learning is a branch of Computer Science and Artificial Intelligence which tries to imitate human learning using algorithms.
         </td>
-    </tr>
-    <tr>
-        <td>
-            Chaquopy
-        </td>
-        <td>
-            Chaquopy makes it possible to include and run Python scripts inside of a mobile application.
-        </td>
-    </tr>
+    </tr>    
 </table>
 
-
 <h1> 2. Overall Description</h1>
-<h2> 2.1. Product Perspective</h2>
-<h3> 2.1.1. System Interfaces</h3>
-<p> In our system our software will communicate with mobile phone’s camera and microphone. Firstly, our application will receive user’s environment information from the phone camera then feed this information to object detection model to find objects of interest. Microphone will be used to receive voice commands from the user to understand and act according to these commands.</p>
-<h3>2.1.2. User Interfaces</h3>
-<p> Our application will consist of simple and easy to use user interfaces so that user will be able to use our app even with high visual impairment. When the application starts there will be only two options presented to the user, these are “Object Detection Mode” and “Obstacle Detection Mode”. Users will be informed about their choice. If they enter to “Object Detection Mode” user is required to choose the object they want to find, at this stage user will be allowed to select their decision with voice input but also they will have the option to select it from a list of possible options.
 
-Our system includes multiple software subsystems and multiple computer science concepts like Machine Learning, Deep Learning and Computer Vision. Due to the multiplicity of concepts, we will be using different programming languages such as Python and Java. In addition, we are planning to introduce this system as a mobile application, we will use Android Studio as our primary IDE. For Python scripts other IDEs may be used. In this section, it is summarized what features are included and what those features will do. This project aims to run on Android 11+ mobile phones. Any camera or hardware that are running on Android 11+ will suffice. Our project has 2 modes. Which are Object Detection and Obstacle Detection. For both modes, we will be using Computer Vision, Machine Learning algorithms and Speech to Text / Text to Speech tools to identify objects and inform the user about it.
-</p><br/>
-<p>In the table below, it is stated what modes the project consists of, a brief explanation and which software tools will be used.
+<h2> 2.1. Product Perspective</h2>
+
+<h3> 2.1.1. System Interfaces</h3>
+<p> 
+In our system our software will communicate with mobile phone’s camera and microphone. Firstly, our application will receive user’s environment information from the phone camera then feed this information to object detection model to find objects of interest. Microphone will be used to receive voice commands from the user to understand and act according to these commands.
+</p>
+
+<h3>2.1.2. User Interfaces</h3>
+<p> 
+Our application will consist of simple and easy to use user interfaces so that user will be able to use our app even with high visual impairment. When the application starts there will be only two options presented to the user, these are “Object Detection Mode” and “Obstacle Detection Mode”. Users will be informed about their choice. If they enter to “Object Detection Mode” user is required to choose the object they want to find, at this stage user will be allowed to select their decision with voice input but also they will have the option to select it from a list of possible options.
+
+Our system includes multiple software subsystems and multiple computer science concepts like Machine Learning, Deep Learning and Computer Vision. Due to the multiplicity of concepts, we will be using different programming languages such as Python and Java. In addition, we are planning to introduce this system as a mobile application; we will use Android Studio as our primary IDE. For Python scripts other IDEs may be used. In this section, it is summarized what features are included and what those features will do. This project aims to run on Android 11+ mobile phones. Any camera or hardware that are running on Android 11+ will suffice. Our project has 2 modes, which are Object Detection and Obstacle Detection. For both modes, we will be using Computer Vision, Machine Learning algorithms and Speech to Text / Text to Speech tools to identify objects and inform the user about it.
+</p>
+<br/>
+<p>
+In the table below, it is stated what modes the project consists of, a brief explanation and which software tools will be used.
 </p>
 
 <table>
@@ -147,7 +153,6 @@ Our system includes multiple software subsystems and multiple computer science c
                 <li>Python</li>
                 <li>Java</li>
                 <li>Android Studio</li>
-                <li>Chaquopy</li>
             </ul>
         </td>
     </tr>
@@ -159,7 +164,6 @@ Our system includes multiple software subsystems and multiple computer science c
                 <li>Python</li>
                 <li>Java</li>
                 <li>Android Studio</li>
-                <li>Chaquopy</li>
             </ul>
         </td>
     </tr>
@@ -167,22 +171,39 @@ Our system includes multiple software subsystems and multiple computer science c
 <h2>2.2. Product Functions </h2>
 
 <h4><b> 2.2.1. Object Identification </b></h4>
-<p>Our system is mainly dependent on object identification. Program should understand the difference between an object and the background from the footage to work. It does it by finding the color  difference between the pixels in the footage, after that program separates these pixels and understands the objects.</p>
+<p>
+Our system is mainly dependent on object identification. Program should understand the difference between an object and the background from the footage to work. It does it by finding the color difference between the pixels in the footage, after that program separates these pixels and understands the objects. 
+</p>
+
 <h4><b> 2.2.2 Environmental Scan </b></h4>
-<p>Environmental scan will be used for searching objects in the user’s environment. This process requires a mobile phone with a sufficient camera. When the user opens the application two options will be presented. First option is obstacle detection. For this option, the user will direct the phone to the  direction that he/she will be walking. Phone camera will get the environment as image inputs and give responses according to the environment whether there is an obstacle in the user’s way or not. Second option is object detection. When a user selects this option he/she will have to select the object to be searched for then the environmental scan begins. During the scanning user will sweep through his/her environment to find the object of interest. If the object that is being searched is detected during this sweeping operation then the response will be given as a voice output. Otherwise there will be no response to the user.</p>
+<p>
+Environmental scan will be used for searching objects in the user’s environment. This process requires a mobile phone with a sufficient camera. When the user opens the application two options will be presented. First option is obstacle detection. For this option, the user will direct the phone to the direction that he/she will be walking. Phone camera will get the environment as image inputs and give responses according to the environment whether there is an obstacle in the user’s way or not. Second option is object detection. When a user selects this option he/she will have to select the object to be searched for then the environmental scan begins. During the scanning user will sweep through his/her environment to find the object of interest. If the object that is being searched is detected during this sweeping operation then the response will be given as a voice output. Otherwise there will be no response to the user.
+</p>
 <h4><b>2.2.3. Guidance System</b></h4>
-<p>Guidance System is one of the most significant systems of the GenEye which will help the user to identify the place of the required object with the help of Notification System. To do so, the program will try to guide the user to centralize the required object on the screen with notifications which will grant them the exact direction of the object to know its location.</p>
+<p>
+Guidance System is one of the most significant systems of the GenEye which will help the user to identify the place of the required object with the help of Notification System. To do so, the program will try to guide the user to centralize the required object on the screen with notifications which will grant them the exact direction of the object to know its location.
+</p>
 <h4><b>2.2.4. Notification System</b></h4>
-<p>Notification system is one of the subsystems of the Object Detection which will help and tell the user to find or know the location of their required object. notification system will inform the user with voice when the required object is detected on the camera. Also, the notification system will aid the user by voice to find their required object during the guidance system.</p>
+<p>
+Notification system is one of the subsystems of the Object Detection which will help and tell the user to find or know the location of their required object. Notification system will inform the user with voice when the required object is detected on the camera. Also, the notification system will aid the user by voice to find their required object during the guidance system.
+</p>
 <h4><b>2.2.5. Search by Voice Input </b></h4>
-<p>Users should be able to tell the system what they are looking for via speech to text methodology. System should understand the speech input and convert it to a string. Thus, the system knows exactly what to search for.</p>
+<p>
+Users should be able to tell the system what they are looking for via speech to text methodology. System should understand the speech input and convert it to a string. Thus, the system knows exactly what to search for.
+</p>
+
 <h4><b>2.2.6. Level of Threat</b></h4>
-<p>As a part of the warning system, it is possible to observe that the level of the warning becomes intensified if the intended object/obstacle is coming closer in the sight of the camera.</p>
+<p>
+As a part of the warning system, it is possible to observe that the level of the warning becomes intensified if the intended object/obstacle is coming closer in the sight of the camera.
+</p>
 
 <h2>2.3 User Classes and Characteristics</h2>
-<p>There is only one actor in our system: Visually impaired user.</p>
+<p>
+There is only one actor in our system: Visually impaired user.
+</p>
 <h3>2.3.1 Visually Impaired User</h3>
-<p>Visually impaired users will not have to login or register to use our application. Only requirement from the user is to download the application and start using it. Tasks are given below:
+<p>
+Visually impaired users will not have to login or register to use our application. Only requirement from the user is to download the application and start using it. Tasks are given below:
 
 * Open the application
 * Point the camera
@@ -360,13 +381,10 @@ Listing and briefly explaining dependencies and assumptions of our system.
 <h1> 4. References</h1>
 [<a id = "1">1</a>] Hutmacher F. Why Is There So Much More Research on Vision Than on Any Other Sensory Modality? Front Psychol. 2019 Oct 4;10:2246. doi: 10.3389/fpsyg.2019.02246. PMID: 31636589; PMCID: PMC6787282.
 <br><br>
-[<a id = "2">2</a>] Chaquopy Python SDK for Android. [Online]. Available : 
-<a href="https://chaquo.com/chaquopy/"> https://chaquo.com/chaquopy </a>
-<br><br>
-[<a id = "3">3</a>] Meet Android Studio. [Online]. Available :
+[<a id = "2">2</a>] Meet Android Studio. [Online]. Available :
 <a href=" https://developer.android.com/studio/intro">https://developer.android.com/studio/intro</a>
 <br><br>
-[<a id = "4">4</a>] YOLO : Real-Time Object Detection. [Online]. Available : 
+[<a id = "3">3</a>] YOLO : Real-Time Object Detection. [Online]. Available : 
 <a href="https://pjreddie.com/darknet/yolo/"> https://pjreddie.com/darknet/yolo/ </a>
 
 
