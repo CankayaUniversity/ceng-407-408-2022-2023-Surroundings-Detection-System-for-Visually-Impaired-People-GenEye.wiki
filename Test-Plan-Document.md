@@ -26,7 +26,7 @@
 
 <h2> 1.2 Overview </h2>
 <p>
-GenEye is a Deep Learning based, real time image processing smartphone application that helps Visually Impaired Users to find some objects and warn Users about obstacles on their way. The use cases of the project had been stated on SRS document. The characteristics of the GenEye will be tested on the system in various settings.
+GenEye is a Deep Learning based, real time image processing smartphone application that helps Visually Impaired Users to find some objects and warn Users about obstacles on their way. The use cases of the project had been stated on the SRS document. The characteristics of the GenEye will be tested on the system in various settings.
 </p>
 
 <h2> 1.3 Scope </h2>
@@ -66,7 +66,7 @@ In this section we will provide a brief explanation of test cases for the charac
 
 <h2> 2.1 Application's UI Interactions </h2>
 <p>
-GenEye's UI have 2 different types of interactions. First, choosing the intended mode on touching the system. Secondly, telling the intended objects name to the voice input screen of the application.
+GenEye's UI has 2 different types of interactions. First, choosing the intended mode on touching the system. Secondly, telling the intended object's name to the voice input screen of the application.
 </p>
 
 <h2> 2.2 Object Detection </h2>
@@ -77,7 +77,10 @@ in the frame.
 
 <h2> 2.3 Obstacle Detection </h2>
 <h2> 2.4 Correct Labeling </h2>
-<p>GenEye is a project that directs users to objects or makes users avoid obstacles. Therefore, it is vital to correctly label found objects. In our application, thresholds of the found objects include a name tag. Tester should seek for objects or obstacles to see if the application is labeled correctly. We tested the labeling throughout the development step. The program should find and correctly label objects and obstacles. For the sake of object detection, if there are no data on the given input, the program should notify the user that there is no such object. For obstacle detection, the program should inform the user about what kind of obstacle is in front of them.</p>
+<p>
+GenEye is a project that directs users to objects or makes users avoid obstacles. Therefore, it is vital to correctly label found objects. In our application, thresholds of the found objects include a name tag. Tester should seek for objects or obstacles to see if the application is labeled correctly. We tested the labeling throughout the development step. The program should find and correctly label objects and obstacles. For the sake of object detection, if there are no data on the given input, the program should notify the user that there is no such object. For obstacle detection, the program should inform the user about what kind of obstacle is in front of them.
+</p>
+
 <h2> 2.5 Voice Input/Output </h2>
 <p> 
 At the beginning the user will say the name of the item they are looking for, If there is an object of interest in the frame GenEye produces a voice alert to notify the user about the presence of the object. And after the desired object is on the screen, it will describe the user to the desired object. When user is selecting the obstacle detection mode GenEye will inform the user about the obstacles on their paths, user should be able to provide voice input to select the mode of interest and get the outputs according to it. 
@@ -87,18 +90,18 @@ At the beginning the user will say the name of the item they are looking for, If
 
 <h3> 2.6.1 Latency </h3>
 <p>
-In Obstacle Detection and Object detection modes GenEye's system needs time for its calculations on image process due to this systems notification of image can be vary in time interval. While we testing this latency test we also observed different events, such as; Testing with different threads, different objects, multiple objects, etc.. Our tests showed us that our latency is 0.4 seconds between frames, this latency can be observed in User's view as 0.8 to 1.1 seconds.  
+In Obstacle Detection and Object detection modes GenEye's system needs time for its calculations on image processing due to this system's notification of image can be varied in time interval. While we tested this latency test we also observed different events, such as; Testing with different threads, different objects, multiple objects, etc.. Our tests showed us that our latency is 0.4 seconds between frames, this latency can be observed in User's view as 0.8 to 1.1 seconds.  
 </p>
 
 <h3> 2.6.2 Ram Usage </h3>
 <p>
-As we mentioned before, GenEye needs to use multiple parts of User's smartphone, such as; camera, microphone, speakers. All these harware usage and inner system analysis in image process also affect on smartphones' RAM. In our tests we tested with multiple environments that have different hardware parts. GenEye's Ram uses different amount of RAM in different modes. In main menu, we saw 5 mb of RAM but in Obstacle Detection and Object Detection modes this results increases to 237 mb.   
+As we mentioned before, GenEye needs to use multiple parts of User's smartphone, such as; camera, microphone, speakers. All these hardware usage and inner system analysis in image processing also affect smartphones' RAM. In our tests we tested with multiple environments that have different hardware parts. GenEye's Ram uses different amounts of RAM in different modes. In the main menu, we saw 5 mb of RAM but in Obstacle Detection and Object Detection modes this results increases to 237 mb. 
 </p>
 
-<h2> 2.7 Machine Learning Accuracy </h2>
-<h2> 2.8 Android Version Test </h2>
+<h2> 2.7 Android Version Test </h2>
 <h1> 3. Features not to be tested </h1>
-<p>After our conversations with our teacher Gül, we did our tests with visually impaired people. We asked Gül teacher's suggestion to visually impaired people and they said it was not necessary. The suggestion was that while guiding them the location of the object they wanted, GenEye will also told them the obstacles on their path. But he said this feature is unnecessary since there are walking sticks. Besides, one of the unnecessary features is to calculate the distance of any object. The solution to this is simple, an estimated proximity calculation can be made according to how far below the screen any object is. Another unnecessary attribute is unusual items. Thanks to modern design and architecture, the strangest possible variation of all kinds of items has been produced, making it difficult for GenEye to recognize them. In addition, it is unnecessary to measure the estimation sensitivity of the application if there is more than one type of search on the screen or more than one of any type.
+<p>
+After our conversations with our teacher Gül, we did our tests with visually impaired people. We asked Gül teacher's suggestion to visually impaired people and they said it was not necessary. The suggestion was that while guiding them the location of the object they wanted, GenEye will also told them the obstacles on their path. But he said this feature is unnecessary since there are walking sticks. Besides, one of the unnecessary features is to calculate the distance of any object. The solution to this is simple, an estimated proximity calculation can be made according to how far below the screen any object is. Another unnecessary attribute is unusual items. Thanks to modern design and architecture, the strangest possible variation of all kinds of items has been produced, making it difficult for GenEye to recognize them. In addition, it is unnecessary to measure the estimation sensitivity of the application if there is more than one type of search on the screen or more than one of any type.
 </p>
 <h1> 4. Item Pass/Fail Criteria </h1>
 <p>In order to determine the success in our project, our application should run properly both of the modes of our applications called as Object Detection and Obstacle detection. In object detection mode, it has to detect the desired object regarding the user input. In obstacle detection mode, obstacles existing in the way of user's path has to be determined and accordingly, system should give warning. If any of the features described in Section 2 comes across to a failure, we will consider the test as failed.
