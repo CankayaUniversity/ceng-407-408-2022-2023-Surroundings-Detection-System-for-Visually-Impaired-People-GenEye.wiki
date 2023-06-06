@@ -77,6 +77,28 @@ GenEye's UI has 2 different types of interactions. First, choosing the intended 
 <h4> 2.1.1.3 Voice Input Button (UI.VIB) </h4>
 <p> Pressing voice input button on the page before object detection will start listening for user input. With this input object detection will start </p>
 
+<h3> 2.1.2 Test Cases </h3>
+<table>
+    <tr>
+        <th>TC ID</th>
+        <th>Requirements</th>
+        <th>Priority</th>
+        <th>Scenario Description</th>
+    </tr>
+    <tr>
+        <td>UI.OSDB</td>
+        <td>-</td>
+        <td>H</td>
+        <td>After starting the application or landing on the main page user presses the obstacle detection button.</td>
+    </tr>
+    <tr>
+        <td>UI.VIB</td>
+        <td>-</td>
+        <td>H</td>
+        <td>After pressing object detection mode button user presses on voice input button on the page that is opened.</td>
+    </tr>
+</table>
+
 <h2> 2.2 Object Detection </h2>
 <p> 
 GenEye uses Users’ phone camera to receive real time visual information about the environment and checks whether there is an object of interest 
