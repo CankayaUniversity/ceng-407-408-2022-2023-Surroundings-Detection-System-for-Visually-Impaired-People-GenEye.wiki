@@ -69,83 +69,13 @@ In this section we will provide a brief explanation of test cases for the charac
 GenEye's UI has 2 different types of interactions. First, choosing the intended mode on touching the system. Secondly, telling the intended object's name to the voice input screen of the application.
 </p>
 
-<h3> 2.1.1 Sub features to be tested </h3>
-<h4> 2.1.1.1 Object Detection Button (UI.OJDB) </h4>
-<p>Selecting object detection will forward to the voice input page.</p>
-<h4> 2.1.1.2 Obstacle Detection Button (UI.OSDB) </h4>
-<p> Selecting obstacle detection will open camera and start providing feedback. </p>
-<h4> 2.1.1.3 Voice Input Button (UI.VIB) </h4>
-<p> Pressing voice input button on the page before object detection will start listening for user input. With this input object detection will start </p>
-
-<h3> 2.1.2 Test Cases </h3>
-<table>
-    <tr>
-        <th>TC ID</th>
-        <th>Requirements</th>
-        <th>Priority</th>
-        <th>Scenario Description</th>
-    </tr>
-    <tr>
-        <td>UI.OJDB</td>
-        <td>-</td>
-        <td>H</td>
-        <td>After starting the application or landing on the main page user presses the object detection button.</td>
-    </tr>
-    <tr>
-        <td>UI.OSDB</td>
-        <td>-</td>
-        <td>H</td>
-        <td>After starting the application or landing on the main page user presses the obstacle detection button.</td>
-    </tr>
-    <tr>
-        <td>UI.VIB</td>
-        <td>-</td>
-        <td>H</td>
-        <td>After pressing object detection mode button user presses on voice input button on the page that is opened.</td>
-    </tr>
-</table>
-
 <h2> 2.2 Object Detection </h2>
 <p> 
 GenEye uses Users’ phone camera to receive real time visual information about the environment and checks whether there is an object of interest 
 in the frame. 
 </p>
 
-<h3> 2.2.1 Sub features to be tested </h3>
-<h4> 2.2.1.1 Detection Accuracy (OJD.DA) </h4>
-<p>Objects of interest should be detected accurately.</p>
-<h4> 2.2.1.2 Detection Output (OJD.DO) </h4>
-<p>When the object of interest is found, a voice output describing its position should be provided.</p>
-<h4> 2.2.1.3 Detect Object of Interest (OJD.DOI) </h4>
-<p>Object detection should be done for only the object name provided in the previous voice input screen.</p>
 
-<h3> 2.2.2 Test Cases </h3>
-<table>
-    <tr>
-        <th>TC ID</th>
-        <th>Requirements</th>
-        <th>Priority</th>
-        <th>Scenario Description</th>
-    </tr>
-    <tr>
-        <td>OJD.DA</td>
-        <td>-</td>
-        <td>H</td>
-        <td>When object detection mode starts it should make detections accurately.</td>
-    </tr>
-    <tr>
-        <td>OJD.DO</td>
-        <td>-</td>
-        <td>H</td>
-        <td>Object detection mode is started after providing object name in the input page and object is found.</td>
-    </tr>
-    <tr>
-        <td>OJD.DOI</td>
-        <td>-</td>
-        <td>H</td>
-        <td>User selected object detection mode, provided object input in the voice input page and object detection mode started for this object only.</td>
-    </tr>
-</table>
 
 <h2> 2.3 Obstacle Detection </h2>
 <h2> 2.4 Correct Labeling </h2>
@@ -218,6 +148,40 @@ After our conversations with our teacher Gül, we did our tests with visually im
         <td>After pressing object detection mode button user presses on voice input button on the page that is opened.</td>
     </tr>
 </table>
+<h3> 2.2.1 Sub features to be tested </h3>
+<h4> 2.2.1.1 Detection Accuracy (OJD.DA) </h4>
+<p>Objects of interest should be detected accurately.</p>
+<h4> 2.2.1.2 Detection Output (OJD.DO) </h4>
+<p>When the object of interest is found, a voice output describing its position should be provided.</p>
+<h4> 2.2.1.3 Detect Object of Interest (OJD.DOI) </h4>
+<p>Object detection should be done for only the object name provided in the previous voice input screen.</p>
 
+<h3> 2.2.2 Test Cases </h3>
+<table>
+    <tr>
+        <th>TC ID</th>
+        <th>Requirements</th>
+        <th>Priority</th>
+        <th>Scenario Description</th>
+    </tr>
+    <tr>
+        <td>OJD.DA</td>
+        <td>-</td>
+        <td>H</td>
+        <td>When object detection mode starts it should make detections accurately.</td>
+    </tr>
+    <tr>
+        <td>OJD.DO</td>
+        <td>-</td>
+        <td>H</td>
+        <td>Object detection mode is started after providing object name in the input page and object is found.</td>
+    </tr>
+    <tr>
+        <td>OJD.DOI</td>
+        <td>-</td>
+        <td>H</td>
+        <td>User selected object detection mode, provided object input in the voice input page and object detection mode started for this object only.</td>
+    </tr>
+</table>
 <h1> 7. References </h1>
 <h1> 8. Test Results </h1>
