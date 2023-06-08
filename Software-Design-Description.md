@@ -90,13 +90,7 @@ In order to make this project successful, software should be tested and tuned if
                 Intelligence which tries to imitate human learning using algorithms.
             </td>
         </tr>
-        <tr>
-            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">Chaquopy</td>
-            <td style="border: 1px solid black; border-collapse: collapse; padding: 10px;">
-                Chaquopy makes it possible to include and run Python scripts inside of a mobile application.
-            </td>
-        </tr>
-    </table>
+</table>
 
 ## 1.4. Overview of This Document
 
@@ -133,12 +127,11 @@ There are all the hardware products we use in our system below:
 * Android Studio[1]
 * Phone Camera
 * Java
-* Chaquopy[2]
-* YOLO Algorithm[3]
-* Automatic Speech Recognition(ASR)[4]
+* YOLO Algorithm[2]
 * We use the Python programming language for many operations in our system.
 
-We used Chaquopy on Android Studio to enable the Python libraries for YOLO and ASR. The application which will be responsible for guiding the visually impaired user and will be developed by a programming language which can combine above solutions. It can be Java or Python. In the future process of development, it will be decided.
+We used the Python deep learning model for YOLO. The application which will be responsible for guiding the visually impaired user and will be developed by a programming language which can combine above solutions. It can be Java or Python. In the future process of development, it will be decided.
+
 </p>
 
 ### 2.1.3. Data Flow Diagram
@@ -178,15 +171,8 @@ In vision pages every mode will display the environment of the user that is bein
 [1] Android Studio by Google and JetBrains 
 <a href="https://developer.android.com/studio"> Android Studio Webpage </a>
 
-[2] Chaquopy by Chaquo Lmt. 
-<a href="https://chaquo.com/chaquopy/"> Chaquopy WebPage </a>
-
-[3] “What is YOLO Algorithm?” by Enes Zvornicanin 
+[2] “What is YOLO Algorithm?” by Enes Zvornicanin 
 <a href="https://www.baeldung.com/cs/yolo-algorithm"> What is YOLO Algorithm? </a>
-
-[4] ”Speech Recognition with Python” by Satish Chandra Gupta 
-<a href="https://www.slanglabs.in/blog/automatic-speech-recognition-in-python-programs"> Speech Recognition with Python </a>
-
 
 
 
