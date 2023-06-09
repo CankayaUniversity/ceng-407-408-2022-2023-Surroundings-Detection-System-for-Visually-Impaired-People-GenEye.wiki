@@ -15,6 +15,9 @@
 * [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/wiki/Software-Design-Description)
 * [407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/407-Project-Report1.pdf)
 * [407 Project Presentation](https://www.canva.com/design/DAFXoVAMYGI/1OUMlNWQE2dls6MkfQAKrw/view?utm_content=DAFXoVAMYGI&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
-* [408 Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/wiki/Test-Plan-Document)
+* [Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/Test%20Plan%20Document.pdf)
+* [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/GenEye%20User%20Manual.pdf)
+* [408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/CENG%20408%20Project%20Report.pdf)
+* [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Surroundings-Detection-System-for-Visually-Impaired-People-GenEye/blob/main/Documents/GenEye%20Poster.pdf)
 
 
